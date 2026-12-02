@@ -39,7 +39,9 @@ jobs:
           BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
           BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
           BLIZZARD_REGION: ${{ vars.BLIZZARD_REGION || 'us' }}
-        run: ./arbitermate-server state feed.json | tee status.txt
+        run: |
+          git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GH_REPO}.git" repo
+          ./arbitermate-server state feed.json repo/README.md | tee status.txt
 
       - name: Publish the feed
         run: |
@@ -47,3 +49,15 @@ jobs:
           gh release view feed >/dev/null 2>&1 || gh release create feed --latest=false --title "Feed" \
             --notes "Hourly sales feed for ArbiterMate companions (feed.json), and the poller's state."
           gh release upload feed feed.json state.tar.gz --clobber
+
+      # What markets are doing, in the README: committed only when it changed. A commit
+      # made with this token starts no workflow.
+      - name: Publish the markets
+        run: |
+          cd repo
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -qm "Markets: $(date -u +'%Y-%m-%d %H:%M') UTC" README.md
+            git push -q
+          fi
