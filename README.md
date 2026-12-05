@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1796438024). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1796441649). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Runed Copper Bracers | 110 Alliance | 100% (69%) | 3s 98c (98s 55c, -96%) | 45 | Hold; buy to craft |
-| Green Iron Bracers | 110 Alliance | 100% (52%) | 13s 42c (23s 24c, -42%) | 586 | Hold; buy to craft |
+| Green Iron Bracers | 110 Alliance | 100% (52%) | 13s 41c (23s 24c, -42%) | 586 | Hold; buy to craft |
 | Practice Lock | 110 Alliance | 100% (69%) | 99c (9s 63c, -90%) | 82 | Hold; buy to craft |
 | Heavy Quiver | 110 Alliance | 100% (61%) | 14s 50c (1g 41s, -90%) | 34 | Hold; buy to craft |
-| Heavy Mithril Gauntlet | 110 Alliance | 100% (43%) | 40s 15c (52s 42c, -23%) | 355 | Hold; buy to craft |
-| Quickdraw Quiver | 110 Alliance | 100% (47%) | 79s 67c (84s 5c, -5%) | 60 | Hold; buy to craft |
-| Elixir of Minor Fortitude | 111 Alliance | 100% (50%) | 1s 45c (73c, +99%) | 2645 | List now |
-| Mystic Heavy Armor Kit | 111 Alliance | 100% (36%) | 22s 47c (15s 58c, +44%) | 325 | List now |
-| Handstitched Leather Boots | 113 Horde | 100% (62%) | 45c (4s 16c, -89%) | 28 | Hold; buy to craft |
-| Green Iron Bracers | 114 Horde | 100% (44%) | 14s 30c (14s 55c, -2%) | 752 | Watch |
-| Heavy Mithril Gauntlet | 114 Horde | 100% (70%) | 38s 86c (65s 26c, -40%) | 471 | Hold; buy to craft |
+| Turtle Scale Bracers | 110 Alliance | 100% (40%) | 1g 24s (1g 39s, -11%) | 38 | Hold; buy to craft |
+| White Leather Jerkin | 111 Alliance | 100% (38%) | 1g 69s (8s 13c, +1981%) | 29 | List now |
+| Elixir of Minor Fortitude | 111 Alliance | 100% (49%) | 1s 45c (75c, +93%) | 2518 | List now |
+| Mystic Heavy Armor Kit | 111 Alliance | 100% (36%) | 22s 43c (15s 60c, +44%) | 320 | List now |
+| Handstitched Leather Boots | 113 Horde | 100% (63%) | 45c (4s 28c, -89%) | 27 | Hold; buy to craft |
+| Green Iron Bracers | 114 Horde | 100% (44%) | 13s 81c (14s 56c, -5%) | 758 | Hold; buy to craft |
+| Heavy Mithril Gauntlet | 114 Horde | 100% (70%) | 41s 50c (66s 2c, -37%) | 458 | Hold; buy to craft |
 | Savory Whimsyfin Delight | 117 Neutral | 100% (32%) | 15s 0c (6s 31c, +138%) | 460 | List now |
-| Lesser Magic Wand | 124 Horde | 100% (72%) | 82s 75c (5s 99c, +1281%) | 64 | List now |
-| Turtle Scale Bracers | 110 Alliance | 98% (40%) | 2g 38s (1g 39s, +71%) | 38 | List now |
-| Azure Silk Hood | 111 Alliance | 97% (51%) | 11s 25c (12s 4c, -7%) | 536 | Hold; buy to craft |
+| Copper Chain Belt | 120 Horde | 100% (69%) | 3g 54s (4s 4c, +8673%) | 60 | List now |
+| Lesser Magic Wand | 124 Horde | 100% (73%) | 1g 15s (6s 1c, +1814%) | 63 | List now |
+| Heavy Mithril Gauntlet | 110 Alliance | 98% (42%) | 40s 31c (52s 29c, -23%) | 360 | Hold; buy to craft |
+| Azure Stormsewn Cord | 110 Alliance | 93% (38%) | 21s 83c (32s 17c, -32%) | 26 | Hold; buy to craft |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Rough Grinding Stone | 120 Horde | 58% (29%) | 2s 93c (7c, +4086%) | 636 | List now |
+| Copper Chain Belt | 120 Horde | 100% (69%) | 3g 54s (4s 4c, +8673%) | 60 | List now |
+| Rough Grinding Stone | 120 Horde | 58% (29%) | 2s 80c (7c, +3900%) | 591 | List now |
+| White Leather Jerkin | 111 Alliance | 100% (38%) | 1g 69s (8s 13c, +1981%) | 29 | List now |
 | Clever Poultice | 113 Horde | 52% (19%) | 50s 0c (2s 46c, +1933%) | 206 | List now |
-| Minor Healing Potion | 117 Neutral | 100% (100%) | 1g 39s (9s 22c, +1408%) | 84 | List now |
-| Lesser Magic Wand | 124 Horde | 100% (72%) | 82s 75c (5s 99c, +1281%) | 64 | List now |
+| Lesser Magic Wand | 124 Horde | 100% (73%) | 1g 15s (6s 1c, +1814%) | 63 | List now |
+| Toughened Leather Gloves | 113 Horde | - (66%) | 19g 9s (1g 10s, +1626%) | 132 | List now |
+| Minor Healing Potion | 117 Neutral | 100% (100%) | 1g 42s (9s 22c, +1451%) | 84 | List now |
+| Medium Leather | 116 Neutral | 50% (26%) | 15s 19c (1s 30c, +1068%) | 5133 | List now |
 | Filet of Redgill | 125 Neutral | - (17%) | 20s 0c (2s 13c, +839%) | 48 | List now |
 | Practice Lock | 124 Horde | 40% (21%) | 9s 99c (1s 7c, +834%) | 31 | List now |
 | Minor Magic Resistance Potion | 111 Alliance | 40% (36%) | 3s 85c (46c, +737%) | 112 | List now |
-| Rough Sharpening Stone | 113 Horde | 44% (28%) | 38c (5c, +660%) | 1211 | List now |
-| Green Iron Bracers | 111 Alliance | 60% (51%) | 1g 97s (26s 6c, +657%) | 712 | List now |
-| First Aid Kit | 124 Horde | 52% (23%) | 15s 0c (2s 16c, +594%) | 189 | List now |
-| Dry Pork Ribs | 113 Horde | 63% (26%) | 5s 85c (86c, +580%) | 671 | List now |
-| Nature Protection Potion | 116 Neutral | 53% (22%) | 21s 99c (3s 51c, +526%) | 118 | List now |
-| Large Seaforium Charge | 114 Horde | 32% (13%) | 78s 16c (12s 84c, +509%) | 255 | List now |
-| Patterned Bronze Bracers | 116 Neutral | 2% (25%) | 1g 17s (19s 68c, +499%) | 21 | List now |
-| Heavy Mithril Gauntlet | 117 Neutral | - (15%) | 2g 38s (40s 50c, +488%) | 38 | List now |
+| Green Iron Bracers | 111 Alliance | 69% (51%) | 1g 97s (26s 6c, +657%) | 712 | List now |
+| Bristle Whisker Catfish | 123 Alliance | 37% (30%) | 95c (13c, +631%) | 674 | List now |
+| Large Seaforium Charge | 114 Horde | 32% (13%) | 87s 65c (12s 91c, +579%) | 247 | List now |
+| Dry Pork Ribs | 113 Horde | 66% (26%) | 5s 45c (86c, +534%) | 663 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
 | Rough Sharpening Stone | 117 Neutral | - (100%) | 1s 32c (1g 56s, -99%) | 64 | Hold; buy to craft |
-| Linen Cloak | 111 Alliance | 100% (100%) | 14c (14s 99c, -99%) | 30 | Hold; buy to craft |
+| Linen Cloak | 111 Alliance | 100% (100%) | 14c (15s 51c, -99%) | 29 | Hold; buy to craft |
 | Copper Bracers | 114 Horde | 8% (79%) | 17c (11s 5c, -98%) | 79 | Hold; buy to craft |
 | Brown Linen Vest | 114 Horde | 12% (55%) | 49c (27s 97c, -98%) | 52 | Hold; buy to craft |
 | Brown Linen Pants | 113 Horde | 100% (100%) | 3s 37c (1g 88s, -98%) | 68 | Hold; buy to craft |
 | Brown Linen Robe | 113 Horde | 12% (100%) | 3s 99c (1g 91s, -98%) | 40 | Hold; buy to craft |
 | Lesser Magic Wand | 110 Alliance | 86% (100%) | 1s 82c (72s 86c, -98%) | 283 | Hold; buy to craft |
+| Novice's Practice Wand | 114 Horde | 25% (100%) | 34c (13s 27c, -97%) | 118 | Hold; buy to craft |
 | Brown Linen Robe | 114 Horde | 100% (100%) | 1s 95c (75s 15c, -97%) | 60 | Hold; buy to craft |
-| Lesser Magic Wand | 114 Horde | 100% (100%) | 1s 58c (59s 12c, -97%) | 209 | Hold; buy to craft |
-| Brown Linen Vest | 111 Alliance | 3% (100%) | 52c (18s 6c, -97%) | 41 | Hold; buy to craft |
-| Embossed Leather Cloak | 110 Alliance | 3% (100%) | 2s 49c (83s 24c, -97%) | 78 | Hold; buy to craft |
-| Novice's Practice Wand | 114 Horde | 27% (100%) | 40c (13s 35c, -97%) | 117 | Hold; buy to craft |
+| Lesser Magic Wand | 114 Horde | 100% (100%) | 1s 58c (60s 25c, -97%) | 205 | Hold; buy to craft |
+| Brown Linen Vest | 111 Alliance | 3% (100%) | 52c (19s 38c, -97%) | 38 | Hold; buy to craft |
 | Greater Magic Wand | 113 Horde | 2% (100%) | 2s 19c (70s 60c, -97%) | 209 | Hold; buy to craft |
-| Simple Kilt | 110 Alliance | 100% (100%) | 2s 19c (64s 35c, -97%) | 123 | Hold; buy to craft |
-| Brown Linen Robe | 110 Alliance | 5% (100%) | 2s 15c (58s 4c, -96%) | 50 | Hold; buy to craft |
+| Simple Kilt | 110 Alliance | 100% (100%) | 2s 4c (62s 5c, -97%) | 128 | Hold; buy to craft |
+| Brown Linen Robe | 111 Alliance | 2% (87%) | 1s 96c (52s 2c, -96%) | 73 | Hold; buy to craft |
+| Brown Linen Robe | 110 Alliance | 5% (100%) | 2s 22c (58s 4c, -96%) | 50 | Hold; buy to craft |
 
 <!-- /markets -->
 
