@@ -5,47 +5,47 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1796463232). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1796466849). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Roasted Boar Meat | 110 Alliance | 100% (48%) | 82c (26c, +215%) | 1997 | List now |
-| White Leather Jerkin | 111 Alliance | 100% (53%) | 2g 2s (8s 80c, +2197%) | 26 | List now |
-| Elixir of Minor Fortitude | 111 Alliance | 100% (49%) | 1s 18c (76c, +55%) | 2568 | List now |
-| Smoked Bear Meat | 111 Alliance | 100% (47%) | 16s 35c (2s 77c, +490%) | 428 | List now |
-| Mystic Heavy Armor Kit | 111 Alliance | 100% (36%) | 17s 73c (15s 64c, +13%) | 326 | List now |
-| Handstitched Leather Boots | 113 Horde | 100% (63%) | 43c (4s 33c, -90%) | 26 | Hold; buy to craft |
-| Gooey Spider Cake | 114 Horde | 100% (44%) | 9s 98c (1s 77c, +464%) | 157 | List now |
-| Flying Tiger Goggles | 114 Horde | 100% (72%) | 10g 28s (91s 92c, +1019%) | 65 | List now |
+| Roasted Boar Meat | 110 Alliance | 100% (48%) | 88c (26c, +238%) | 1986 | List now |
+| Patterned Bronze Bracers | 110 Alliance | 100% (67%) | 90s 53c (11s 81c, +667%) | 135 | List now |
+| Barbaric Gloves | 110 Alliance | 100% (47%) | 4g 36s (40s 65c, +973%) | 40 | List now |
+| Runecloth Gloves | 110 Alliance | 100% (42%) | 2g 97s (96s 8c, +210%) | 243 | List now |
+| White Leather Jerkin | 111 Alliance | 100% (53%) | 2s 60c (8s 85c, -71%) | 26 | Hold; buy to craft |
+| Smoked Bear Meat | 111 Alliance | 100% (47%) | 16s 35c (2s 77c, +490%) | 427 | List now |
+| Mystic Heavy Armor Kit | 111 Alliance | 100% (36%) | 17s 30c (15s 66c, +10%) | 330 | List now |
+| Handstitched Leather Boots | 113 Horde | 100% (63%) | 43c (4s 27c, -90%) | 27 | Hold; buy to craft |
+| Flying Tiger Goggles | 114 Horde | 100% (72%) | 11g 14s (91s 92c, +1112%) | 65 | List now |
 | Coyote Steak | 116 Neutral | 100% (76%) | 8s 0c (3s 52c, +127%) | 29 | List now |
-| Elixir of Minor Agility | 117 Neutral | 100% (56%) | 22s 85c (14s 83c, +54%) | 66 | List now |
+| Potion of Beast Slaying | 116 Neutral | 100% (64%) | 45s 2c (29s 51c, +53%) | 88 | List now |
+| Elixir of Minor Agility | 117 Neutral | 100% (56%) | 23s 84c (15s 14c, +57%) | 64 | List now |
+| Green Iron Bracers | 111 Alliance | 98% (55%) | 12s 94c (25s 86c, -50%) | 723 | Hold; buy to craft |
+| Azure Stormsewn Cord | 110 Alliance | 98% (38%) | 21s 84c (31s 28c, -30%) | 28 | Hold; buy to craft |
 | Dreamweave Gloves | 110 Alliance | 94% (42%) | 5g 27s (2g 44s, +116%) | 34 | List now |
-| Copper Modulator | 117 Neutral | 93% (50%) | 7s 40c (9s 70c, -24%) | 194 | Hold; buy to craft |
-| Azure Stormsewn Cord | 110 Alliance | 93% (38%) | 21s 84c (31s 27c, -30%) | 28 | Hold; buy to craft |
-| Greater Mana Potion | 125 Neutral | 91% (60%) | 9s 8c (14s 3c, -35%) | 68 | Hold; buy to craft |
-| Goblin Rocket Fuel | 125 Neutral | 89% (34%) | 34s 66c (46s 52c, -25%) | 140 | Hold; buy to craft |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Small Silk Pack | 113 Horde | - (12%) | 12g 67s (42s 16c, +2906%) | 249 | List now |
-| White Leather Jerkin | 111 Alliance | 100% (53%) | 2g 2s (8s 80c, +2197%) | 26 | List now |
-| Clever Poultice | 113 Horde | - (20%) | 50s 0c (2s 48c, +1916%) | 197 | List now |
-| Copper Chain Belt | 120 Horde | 100% (97%) | 63s 74c (3s 99c, +1497%) | 61 | List now |
-| Rough Grinding Stone | 120 Horde | 74% (30%) | 1s 2c (7c, +1357%) | 567 | List now |
-| Flying Tiger Goggles | 114 Horde | 100% (72%) | 10g 28s (91s 92c, +1019%) | 65 | List now |
+| Clever Poultice | 113 Horde | 0% (20%) | 49s 40c (2s 78c, +1677%) | 197 | List now |
+| Flying Tiger Goggles | 110 Alliance | 100% (100%) | 4g 95s (32s 97c, +1403%) | 65 | List now |
+| Small Silk Pack | 113 Horde | - (29%) | 6g 23s (41s 77c, +1393%) | 254 | List now |
+| Truesilver Rod | 110 Alliance | - (49%) | 5g 23s (42s 9c, +1143%) | 78 | List now |
+| Flying Tiger Goggles | 114 Horde | 100% (72%) | 11g 14s (91s 92c, +1112%) | 65 | List now |
+| Barbaric Gloves | 110 Alliance | 100% (47%) | 4g 36s (40s 65c, +973%) | 40 | List now |
+| Nimble Leather Gloves | 110 Alliance | 100% (100%) | 1g 75s (16s 96c, +932%) | 137 | List now |
+| Rough Grinding Stone | 120 Horde | 74% (30%) | 65c (7c, +829%) | 567 | List now |
 | Large Seaforium Charge | 119 Alliance | 46% (16%) | 1g 49s (16s 28c, +821%) | 38 | List now |
-| Copper Chain Pants | 114 Horde | 100% (100%) | 45s 79c (5s 49c, +734%) | 254 | List now |
+| Red Linen Bag | 113 Horde | 76% (54%) | 49s 55c (5s 50c, +801%) | 244 | List now |
+| Patterned Bronze Bracers | 110 Alliance | 100% (67%) | 90s 53c (11s 81c, +667%) | 135 | List now |
 | Nature Protection Potion | 119 Alliance | 67% (24%) | 33s 24c (4s 55c, +631%) | 194 | List now |
-| SAF-T Copper Bomb | 114 Horde | 81% (34%) | 31s 0c (4s 83c, +542%) | 86 | List now |
-| Rough Weightstone | 111 Alliance | 25% (12%) | 19c (3c, +533%) | 1140 | List now |
-| Large Seaforium Charge | 114 Horde | 41% (13%) | 78s 48c (13s 3c, +502%) | 248 | List now |
-| Smoked Bear Meat | 111 Alliance | 100% (47%) | 16s 35c (2s 77c, +490%) | 428 | List now |
-| Goldthorn Tea | 117 Neutral | - (14%) | 49s 0c (8s 56c, +472%) | 215 | List now |
-| Gooey Spider Cake | 114 Horde | 100% (44%) | 9s 98c (1s 77c, +464%) | 157 | List now |
+| Rage Potion | 113 Horde | 42% (26%) | 3s 49c (51c, +584%) | 1344 | List now |
+| Mageweave Reagent Bag | 110 Alliance | 38% (49%) | 30g 50s (4g 65s, +555%) | 51 | List now |
+| Woolen Bag | 110 Alliance | 100% (100%) | 1g 23s (19s 98c, +519%) | 128 | List now |
 
 ### Prices down
 
@@ -53,19 +53,19 @@ Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix t
 |---|---|---|---|---|---|
 | Light Leather Quiver | 110 Alliance | - (100%) | 45c (64s 51c, -99%) | 34 | Hold; buy to craft |
 | Rough Sharpening Stone | 117 Neutral | - (100%) | 1s 39c (1g 53s, -99%) | 65 | Hold; buy to craft |
-| Linen Cloak | 111 Alliance | 8% (100%) | 15c (13s 74c, -99%) | 32 | Hold; buy to craft |
-| Copper Bracers | 114 Horde | 8% (78%) | 16c (10s 80c, -99%) | 81 | Hold; buy to craft |
-| Brown Linen Pants | 113 Horde | 3% (100%) | 3s 30c (1g 97s, -98%) | 65 | Hold; buy to craft |
-| Gem-studded Leather Belt | 113 Horde | - (100%) | 59s 90c (28g 87s, -98%) | 51 | Hold; buy to craft |
-| Brown Linen Robe | 113 Horde | 13% (100%) | 3s 45c (1g 64s, -98%) | 46 | Hold; buy to craft |
-| Lesser Magic Wand | 114 Horde | 8% (100%) | 1s 39c (64s 10c, -98%) | 192 | Hold; buy to craft |
-| Brown Linen Vest | 111 Alliance | 7% (100%) | 46c (18s 69c, -98%) | 39 | Hold; buy to craft |
+| Linen Cloak | 111 Alliance | 8% (100%) | 15c (14s 17c, -99%) | 31 | Hold; buy to craft |
+| Copper Bracers | 114 Horde | 7% (78%) | 16c (10s 80c, -99%) | 81 | Hold; buy to craft |
+| Gem-studded Leather Belt | 113 Horde | - (100%) | 59s 90c (28g 95s, -98%) | 51 | Hold; buy to craft |
+| Brown Linen Robe | 113 Horde | 14% (100%) | 3s 45c (1g 64s, -98%) | 46 | Hold; buy to craft |
+| Lesser Magic Wand | 114 Horde | 8% (100%) | 1s 38c (64s 48c, -98%) | 191 | Hold; buy to craft |
+| Brown Linen Vest | 111 Alliance | 7% (100%) | 46c (18s 83c, -98%) | 39 | Hold; buy to craft |
 | Brown Linen Robe | 114 Horde | 0% (100%) | 1s 96c (74s 48c, -97%) | 61 | Hold; buy to craft |
-| Simple Kilt | 123 Alliance | 15% (62%) | 3s 6c (1g 12s, -97%) | 32 | Hold; buy to craft |
-| Novice's Practice Wand | 114 Horde | 12% (100%) | 38c (12s 88c, -97%) | 122 | Hold; buy to craft |
+| Simple Kilt | 123 Alliance | 16% (62%) | 3s 6c (1g 13s, -97%) | 32 | Hold; buy to craft |
+| Novice's Practice Wand | 114 Horde | 13% (100%) | 39c (12s 89c, -97%) | 121 | Hold; buy to craft |
 | Lesser Magic Wand | 111 Alliance | 12% (100%) | 1s 71c (53s 63c, -97%) | 283 | Hold; buy to craft |
-| Simple Kilt | 110 Alliance | 5% (100%) | 2s 6c (63s 86c, -97%) | 124 | Hold; buy to craft |
-| Simple Kilt | 111 Alliance | 8% (100%) | 1s 89c (55s 45c, -97%) | 108 | Hold; buy to craft |
+| Simple Kilt | 110 Alliance | 5% (100%) | 2s 12c (63s 86c, -97%) | 124 | Hold; buy to craft |
+| Rough Boomstick | 113 Horde | - (100%) | 5s 0c (1g 47s, -97%) | 42 | Hold; buy to craft |
+| Simple Kilt | 113 Horde | 100% (100%) | 2s 35c (66s 74c, -96%) | 142 | Hold; buy to craft |
 
 <!-- /markets -->
 
