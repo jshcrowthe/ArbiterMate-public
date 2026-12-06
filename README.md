@@ -5,47 +5,47 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1796520836). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1796524477). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
 | Fine Leather Boots | 110 Alliance | 100% (50%) | 3s 79c (11s 7c, -66%) | 105 | Hold; buy to craft |
-| Dark Leather Cloak | 110 Alliance | 100% (73%) | 6s 16c (23s 21c, -73%) | 174 | Hold; buy to craft |
-| Roasted Boar Meat | 110 Alliance | 100% (48%) | 20c (27c, -26%) | 1957 | Hold; buy to craft |
-| Rough Bronze Leggings | 110 Alliance | 100% (53%) | 1g 16s (13s 40c, +771%) | 389 | List now |
+| Roasted Boar Meat | 110 Alliance | 100% (48%) | 22c (27c, -19%) | 1988 | Hold; buy to craft |
+| Rough Bronze Leggings | 110 Alliance | 100% (53%) | 1g 46s (13s 40c, +996%) | 389 | List now |
 | Gloves of Meditation | 110 Alliance | 100% (49%) | 13s 45c (19s 67c, -32%) | 109 | Hold; buy to craft |
 | Rough Boomstick | 110 Alliance | 100% (46%) | 2s 82c (16s 91c, -83%) | 50 | Hold; buy to craft |
-| Red Woolen Bag | 110 Alliance | 100% (58%) | 23s 95c (35s 18c, -32%) | 126 | Hold; buy to craft |
+| Red Woolen Bag | 110 Alliance | 100% (63%) | 81s 3c (40s 32c, +101%) | 129 | List now |
 | Guardian Gloves | 110 Alliance | 100% (50%) | 16s 40c (20s 41c, -20%) | 361 | Hold; buy to craft |
-| Steel Plate Helm | 110 Alliance | 100% (58%) | 41s 26c (47s 64c, -13%) | 110 | Hold; buy to craft |
-| Dreamweave Gloves | 110 Alliance | 100% (43%) | 1g 98s (2g 49s, -20%) | 33 | Hold; buy to craft |
+| Copper Rod | 110 Alliance | 100% (75%) | 3g 66s (28s 74c, +1176%) | 77 | List now |
+| Dreamweave Gloves | 110 Alliance | 100% (42%) | 1g 98s (2g 49s, -20%) | 33 | Hold; buy to craft |
 | Truesilver Rod | 110 Alliance | 100% (63%) | 36s 25c (43s 3c, -16%) | 72 | Hold; buy to craft |
 | Runecloth Gloves | 110 Alliance | 100% (62%) | 97s 86c (96s 92c, +1%) | 236 | Watch |
-| Minor Mana Oil | 110 Alliance | 100% (77%) | 5s 2c (12s 78c, -61%) | 102 | Hold; buy to craft |
-| Heavy Woolen Gloves | 111 Alliance | 100% (67%) | 1g 9s (10s 0c, +994%) | 52 | List now |
-| Smoked Bear Meat | 111 Alliance | 100% (49%) | 76c (2s 96c, -74%) | 404 | Hold; buy to craft |
+| Heavy Woolen Gloves | 111 Alliance | 100% (67%) | 54s 23c (9s 74c, +457%) | 54 | List now |
+| Smoked Bear Meat | 111 Alliance | 100% (49%) | 75c (2s 90c, -74%) | 414 | Hold; buy to craft |
+| Dragonscale Gauntlets | 111 Alliance | 100% (34%) | 23g 55s (4g 69s, +401%) | 20 | List now |
+| Lesser Mender's Potion | 111 Alliance | 100% (40%) | 7s 80c (3s 77c, +107%) | 54 | List now |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Handstitched Leather Belt | 111 Alliance | 100% (96%) | 1g 68s (9s 14c, +1739%) | 95 | List now |
-| Handstitched Leather Vest | 124 Horde | 100% (100%) | 4g 18s (26s 82c, +1461%) | 30 | List now |
-| Camp Chair | 119 Alliance | 37% (20%) | 49s 0c (4s 31c, +1037%) | 114 | List now |
-| Heavy Woolen Gloves | 111 Alliance | 100% (67%) | 1g 9s (10s 0c, +994%) | 52 | List now |
-| Basic Campfire Kit | 125 Neutral | 13% (36%) | 43s 65c (4s 30c, +915%) | 153 | List now |
-| Rough Bronze Leggings | 110 Alliance | 100% (53%) | 1g 16s (13s 40c, +771%) | 389 | List now |
-| Practice Lock | 120 Horde | 90% (44%) | 10s 7c (1s 19c, +746%) | 21 | List now |
-| EZ-Thro Wrap | 110 Alliance | 42% (33%) | 80s 0c (9s 77c, +719%) | 126 | List now |
-| Thistle Tea | 117 Neutral | 29% (12%) | 92s 0c (11s 84c, +677%) | 172 | List now |
+| Handstitched Leather Belt | 111 Alliance | 100% (96%) | 2g 1s (9s 14c, +2102%) | 95 | List now |
+| Dark Leather Pants | 111 Alliance | 100% (94%) | 10g 39s (59s 24c, +1655%) | 97 | List now |
+| Handstitched Leather Vest | 124 Horde | 100% (100%) | 4g 56s (26s 82c, +1602%) | 30 | List now |
+| Minor Mana Oil | 110 Alliance | 100% (100%) | 5g 60s (33s 42c, +1577%) | 103 | List now |
+| Rough Copper Vest | 114 Horde | 100% (100%) | 4g 3s (24s 87c, +1522%) | 87 | List now |
+| Copper Rod | 110 Alliance | 100% (75%) | 3g 66s (28s 74c, +1176%) | 77 | List now |
+| Rough Bronze Leggings | 110 Alliance | 100% (53%) | 1g 46s (13s 40c, +996%) | 389 | List now |
+| Lesser Wizard Oil | 110 Alliance | 89% (90%) | 8g 43s (78s 2c, +981%) | 96 | List now |
+| Greater Magic Wand | 110 Alliance | 100% (100%) | 2g 16s (21s 51c, +906%) | 159 | List now |
+| Basic Campfire Kit | 125 Neutral | 12% (35%) | 43s 65c (4s 34c, +906%) | 153 | List now |
+| Thistle Tea | 117 Neutral | 32% (12%) | 92s 0c (11s 84c, +677%) | 172 | List now |
+| Azure Silk Cloak | 111 Alliance | 82% (31%) | 3g 29s (43s 94c, +650%) | 23 | List now |
 | Clever Poultice | 119 Alliance | 30% (9%) | 8s 0c (1s 10c, +627%) | 108 | List now |
-| First Aid Kit | 119 Alliance | 52% (26%) | 7s 99c (1s 19c, +571%) | 132 | List now |
-| Rockscale Cod | 116 Neutral | 19% (26%) | 1s 95c (30c, +550%) | 1033 | List now |
-| Strong Anti-Venom | 124 Horde | 50% (18%) | 9s 0c (1s 39c, +547%) | 100 | List now |
-| Cured Light Hide | 123 Alliance | 45% (17%) | 18s 32c (2s 97c, +517%) | 362 | List now |
-| Mithril Gyro-Shot | 116 Neutral | 40% (20%) | 98c (16c, +512%) | 30582 | List now |
+| Minor Wizard Oil | 110 Alliance | 100% (100%) | 2g 40s (33s 83c, +610%) | 313 | List now |
+| Rockscale Cod | 116 Neutral | 19% (26%) | 1s 95c (29c, +572%) | 983 | List now |
 
 ### Prices down
 
@@ -53,19 +53,19 @@ Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix t
 |---|---|---|---|---|---|
 | Rough Sharpening Stone | 117 Neutral | - (100%) | 34c (1g 50s, -100%) | 67 | Hold; buy to craft |
 | Light Leather Quiver | 110 Alliance | 20% (100%) | 66c (54s 3c, -99%) | 41 | Hold; buy to craft |
-| Brown Linen Pants | 113 Horde | 100% (100%) | 3s 25c (2g 5s, -98%) | 64 | Hold; buy to craft |
-| Brown Linen Robe | 114 Horde | - (100%) | 1s 60c (80s 0c, -98%) | 57 | Hold; buy to craft |
-| Lesser Magic Wand | 110 Alliance | 100% (100%) | 1s 80c (86s 40c, -98%) | 255 | Hold; buy to craft |
+| Brown Linen Pants | 113 Horde | 100% (100%) | 3s 25c (2g 6s, -98%) | 64 | Hold; buy to craft |
+| Brown Linen Robe | 114 Horde | 3% (100%) | 1s 61c (77s 14c, -98%) | 59 | Hold; buy to craft |
 | Brown Linen Robe | 113 Horde | 11% (57%) | 3s 16c (1g 44s, -98%) | 43 | Hold; buy to craft |
-| Copper Bracers | 114 Horde | 29% (59%) | 23c (10s 8c, -98%) | 87 | Hold; buy to craft |
-| Lesser Magic Wand | 111 Alliance | 11% (100%) | 1s 31c (56s 4c, -98%) | 266 | Hold; buy to craft |
-| Gem-studded Leather Belt | 113 Horde | 15% (100%) | 45s 90c (18g 60s, -98%) | 45 | Hold; buy to craft |
-| Lesser Magic Wand | 114 Horde | 4% (100%) | 1s 38c (55s 61c, -98%) | 209 | Hold; buy to craft |
+| Lesser Magic Wand | 111 Alliance | 10% (100%) | 1s 31c (54s 74c, -98%) | 272 | Hold; buy to craft |
+| Lesser Magic Wand | 114 Horde | 5% (100%) | 1s 40c (57s 33c, -98%) | 203 | Hold; buy to craft |
+| Gem-studded Leather Belt | 113 Horde | 13% (100%) | 45s 95c (18g 54s, -98%) | 45 | Hold; buy to craft |
+| Copper Bracers | 114 Horde | 29% (58%) | 25c (9s 99c, -97%) | 88 | Hold; buy to craft |
+| Rough Boomstick | 113 Horde | 7% (100%) | 3s 95c (1g 56s, -97%) | 39 | Hold; buy to craft |
 | Brown Linen Vest | 111 Alliance | 8% (100%) | 46c (17s 46c, -97%) | 42 | Hold; buy to craft |
-| Simple Kilt | 110 Alliance | 100% (100%) | 2s 1c (68s 96c, -97%) | 138 | Hold; buy to craft |
-| Rough Boomstick | 113 Horde | 7% (100%) | 4s 58c (1g 56s, -97%) | 39 | Hold; buy to craft |
+| Charred Wolf Meat | 110 Alliance | 37% (100%) | 6c (2s 22c, -97%) | 667 | Hold; buy to craft |
+| Simple Kilt | 110 Alliance | 100% (100%) | 2s 7c (68s 28c, -97%) | 139 | Hold; buy to craft |
 | Simple Kilt | 111 Alliance | 2% (100%) | 1s 74c (55s 82c, -97%) | 107 | Hold; buy to craft |
-| Charred Wolf Meat | 110 Alliance | 38% (100%) | 7c (2s 20c, -97%) | 672 | Hold; buy to craft |
+| Runed Copper Bracers | 110 Alliance | 2% (70%) | 3s 67c (1g 3s, -96%) | 43 | Hold; buy to craft |
 
 <!-- /markets -->
 
