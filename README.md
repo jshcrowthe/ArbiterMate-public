@@ -5,7 +5,7 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1796736804). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1796740401). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
@@ -16,40 +16,40 @@ No market is swinging well over its usual.
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
 | Transmute: Water to Undeath | 124 Horde | - | 1g 79s (33s 6c, +441%) | 299 | List now |
-| Gyrochronatom | 124 Horde | 100% (100%) | 44s 21c (21s 62c, +104%) | 69 | List now |
-| Embossed Leather Gloves | 114 Horde | 100% (100%) | 48s 76c (25s 31c, +93%) | 252 | List now |
-| Hi-Explosive Bomb | 119 Alliance | 62% (62%) | 35s 0c (20s 91c, +67%) | 80 | List now |
-| Spotted Yellowtail | 114 Horde | 23% (23%) | 81c (50c, +62%) | 3780 | List now |
-| Small Silk Pack | 113 Horde | - | 1g 46s (93s 70c, +56%) | 81 | List now |
-| Ez-Thro Dynamite | 111 Alliance | 24% (24%) | 6s 41c (4s 41c, +45%) | 231 | List now |
-| Fermenter | 119 Alliance | - | 17s 49c (12s 13c, +44%) | 21 | List now |
-| Lesser Mana Oil | 120 Horde | 29% (29%) | 19s 16c (13s 43c, +43%) | 32 | List now |
-| Runed Copper Gauntlets | 111 Alliance | 100% (100%) | 73s 98c (52s 32c, +41%) | 20 | List now |
-| The Big One | 114 Horde | 39% (39%) | 50s 31c (37s 25c, +35%) | 38 | List now |
-| Toughened Leather Gloves | 110 Alliance | - | 86s 0c (63s 88c, +35%) | 38 | List now |
-| Lesser Mana Oil | 116 Neutral | - | 42s 50c (32s 55c, +31%) | 26 | List now |
-| Light Leather | 121 Neutral | 16% (16%) | 79c (61c, +30%) | 182 | List now |
-| Heavy Weightstone | 110 Alliance | 24% (24%) | 5s 11c (3s 96c, +29%) | 162 | List now |
+| Gyrochronatom | 124 Horde | 95% (95%) | 80s 42c (22s 46c, +258%) | 70 | List now |
+| Filet of Redgill | 114 Horde | 100% (100%) | 57c (16c, +256%) | 8731 | List now |
+| Mystic Heavy Armor Kit | 116 Neutral | - | 72s 0c (21s 38c, +237%) | 22 | List now |
+| Lodestone | 114 Horde | - | 7s 0c (2s 16c, +224%) | 72 | List now |
+| Cured Thick Hide | 124 Horde | - | 49s 87c (18s 65c, +167%) | 106 | List now |
+| Embossed Leather Gloves | 114 Horde | 100% (100%) | 65s 34c (25s 31c, +158%) | 252 | List now |
+| Spider Sausage | 111 Alliance | - | 10s 0c (3s 98c, +151%) | 108 | List now |
+| Transmute: Earth to Life | 123 Alliance | - | 3g 25s (1g 32s, +145%) | 61 | List now |
+| Lesser Mana Oil | 116 Neutral | - | 77s 77c (32s 55c, +139%) | 26 | List now |
+| Slitherskin Mackerel | 120 Horde | - | 45c (22c, +105%) | 69 | List now |
+| Wildvine Potion | 113 Horde | 69% (69%) | 26s 1c (13s 19c, +97%) | 137 | List now |
+| Minor Spellblasting Potion | 110 Alliance | - | 3s 99c (2s 10c, +90%) | 96 | List now |
+| Elixir of Minor Force | 120 Horde | 33% (33%) | 99c (53c, +87%) | 179 | List now |
+| Minor Troll's Blood Elixir | 110 Alliance | 26% (26%) | 3s 86c (2s 16c, +79%) | 202 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
+| Light Leather Reagent Bag | 110 Alliance | - | 16s 99c (4g 65s, -96%) | 22 | Hold; buy to craft |
 | Heavy Quiver | 110 Alliance | 100% (100%) | 20s 90c (3g 12s, -93%) | 34 | Hold; buy to craft |
+| Copper Chain Belt | 110 Alliance | - | 2s 0c (21s 1c, -90%) | 221 | Hold; buy to craft |
 | Truesilver Rod | 110 Alliance | - | 39s 98c (2g 35s, -83%) | 49 | Hold; buy to craft |
-| Lean Wolf Steak | 111 Alliance | - | 2s 0c (3s 6c, -35%) | 27 | Hold; buy to craft |
-| Runecloth Reagent Bag | 110 Alliance | - | 2g 70s (3g 82s, -29%) | 87 | Hold; buy to craft |
-| Filet of Redgill | 110 Alliance | 11% (11%) | 15c (20c, -25%) | 526 | Hold; buy to craft |
-| Azure Gustwoven Bracers | 113 Horde | - | 37s 79c (50s 4c, -24%) | 21 | Hold; buy to craft |
-| Raging Raptor Ribs | 114 Horde | 20% (20%) | 4s 94c (6s 50c, -24%) | 133 | Hold; buy to craft |
-| Goblin Rocket Fuel | 119 Alliance | - | 19s 49c (25s 21c, -23%) | 141 | Hold; buy to craft |
-| Tin Bar | 120 Horde | - | 2s 26c (2s 92c, -23%) | 276 | Hold; buy to craft |
-| Wild Leather Cloak | 111 Alliance | - | 97s 50c (1g 25s, -22%) | 26 | Hold; buy to craft |
-| Azure Silk Hood | 110 Alliance | 22% (22%) | 14s 55c (18s 66c, -22%) | 207 | Hold; buy to craft |
-| Great Rage Potion | 117 Neutral | 40% (40%) | 4s 37c (5s 57c, -22%) | 92 | Hold; buy to craft |
-| Fermenter | 110 Alliance | 12% (12%) | 46s 54c (56s 42c, -18%) | 25 | Hold; buy to craft |
-| Spiced Wolf Meat | 119 Alliance | 11% (11%) | 36c (43c, -16%) | 95 | Hold; buy to craft |
-| Rockscale Cod | 119 Alliance | - | 40c (47c, -15%) | 101 | Hold; buy to craft |
+| Small Silk Pack | 113 Horde | - | 20s 76c (93s 70c, -78%) | 81 | Hold; buy to craft |
+| Sunny Tea | 110 Alliance | - | 46s 0c (89s 73c, -49%) | 184 | Hold; buy to craft |
+| Prehistoric Pulled Raptor | 124 Horde | - | 12s 99c (24s 61c, -47%) | 318 | Hold; buy to craft |
+| Elixir of the Grizzly | 120 Horde | - | 1g 64s (2g 95s, -44%) | 30 | Hold; buy to craft |
+| Rough Blasting Powder | 119 Alliance | 19% (19%) | 10c (18c, -44%) | 1251 | Hold; buy to craft |
+| Great Rage Potion | 117 Neutral | 38% (38%) | 3s 21c (5s 58c, -42%) | 93 | Hold; buy to craft |
+| Ez-Thro Dynamite II | 116 Neutral | - | 16s 0c (27s 20c, -41%) | 46 | Hold; buy to craft |
+| Crafted Solid Shot | 119 Alliance | - | 5c (8c, -38%) | 8600 | Hold; buy to craft |
+| Spiced Chili Crab | 116 Neutral | - | 18s 99c (28s 76c, -34%) | 45 | Hold; buy to craft |
+| Raging Raptor Ribs | 114 Horde | 19% (19%) | 4s 21c (6s 7c, -31%) | 160 | Hold; buy to craft |
+| Azure Gustwoven Bracers | 113 Horde | 40% (40%) | 33s 51c (47s 48c, -29%) | 23 | Hold; buy to craft |
 
 <!-- /markets -->
 
