@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1796952821). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1796956412). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Fine Leather Tunic | 111 Alliance | 100% (43%) | 11s 45c (39s 90c, -71%) | 33 | Hold; buy to craft |
+| Copper Rod | 110 Alliance | 100% (70%) | 12g 35s (1g 28s, +858%) | 96 | List now |
+| Cloudy Stormsewn Shoes | 111 Alliance | 100% (45%) | 16g 50s (89s 74c, +1739%) | 28 | List now |
+| Lesser Mana Potion | 113 Horde | 100% (77%) | 84c (57c, +47%) | 1045 | List now |
 | Radiant Belt | 114 Horde | 100% (56%) | 313g 37s (33g 64s, +832%) | 34 | List now |
 | Lesser Troll's Blood Elixir | 116 Neutral | 100% (71%) | 1g 91s (68s 7c, +181%) | 43 | List now |
-| Crafted Solid Shot | 116 Neutral | 100% (69%) | 7c (6c, +17%) | 37013 | List now |
-| Silver Skeleton Key | 119 Alliance | 100% (62%) | 43s 34c (2s 23c, +1843%) | 58 | List now |
-| Elixir of Minor Fortitude | 120 Horde | 100% (74%) | 2s 23c (61c, +266%) | 328 | List now |
-| Silver Contact | 120 Horde | 100% (47%) | 2s 14c (54c, +296%) | 485 | List now |
-| Flying Tiger Goggles | 111 Alliance | 97% (47%) | 6s 96c (10s 76c, -35%) | 95 | Hold; buy to craft |
-| Minor Healing Potion | 123 Alliance | 94% (59%) | 4c (6c, -33%) | 221 | Hold; buy to craft |
-| Holy Protection Potion | 123 Alliance | 92% (57%) | 22s 98c (3s 43c, +570%) | 36 | List now |
-| Gyromatic Micro-Adjustor | 113 Horde | 90% (68%) | 46s 96c (92s 78c, -49%) | 67 | Hold; buy to craft |
-| Enchanted Mageweave Pouch | 113 Horde | 85% (54%) | 2g 5s (2g 57s, -20%) | 42 | Hold; buy to craft |
-| Rough Blasting Powder | 124 Horde | 81% (47%) | 1s 19c (29c, +310%) | 2200 | List now |
-| Minor Troll's Blood Elixir | 114 Horde | 79% (53%) | 1s 26c (82c, +54%) | 483 | List now |
-| Rugged Leather Pants | 113 Horde | 78% (48%) | 18s 60c (9s 2c, +106%) | 70 | List now |
+| Crafted Solid Shot | 116 Neutral | 100% (69%) | 7c (6c, +17%) | 36480 | List now |
+| Silver Skeleton Key | 119 Alliance | 100% (61%) | 28s 70c (3s 21c, +794%) | 60 | List now |
+| Elixir of Minor Fortitude | 120 Horde | 100% (73%) | 2s 19c (62c, +253%) | 325 | List now |
+| Silver Contact | 120 Horde | 100% (46%) | 2s 12c (56c, +279%) | 485 | List now |
+| Minor Healing Potion | 123 Alliance | 98% (59%) | 5c (6c, -17%) | 218 | Hold; buy to craft |
+| Flying Tiger Goggles | 111 Alliance | 97% (47%) | 4s 49c (10s 76c, -58%) | 94 | Hold; buy to craft |
+| Gyromatic Micro-Adjustor | 113 Horde | 90% (68%) | 46s 96c (92s 78c, -49%) | 66 | Hold; buy to craft |
+| Rugged Leather Pants | 113 Horde | 82% (48%) | 27s 0c (9s 2c, +199%) | 69 | List now |
+| Rough Blasting Powder | 124 Horde | 81% (47%) | 2s 0c (29c, +590%) | 2169 | List now |
+| Minor Troll's Blood Elixir | 114 Horde | 81% (53%) | 7s 20c (82c, +778%) | 476 | List now |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Silver Skeleton Key | 119 Alliance | 100% (62%) | 43s 34c (2s 23c, +1843%) | 58 | List now |
-| Brilliant Smallfish | 117 Neutral | 48% (29%) | 15s 0c (97c, +1446%) | 262 | List now |
-| Rough Sharpening Stone | 120 Horde | 7% (33%) | 1s 10c (9c, +1122%) | 290 | List now |
-| Handful of Copper Bolts | 116 Neutral | - (50%) | 44s 0c (3s 81c, +1055%) | 81 | List now |
-| Roasted Boar Meat | 119 Alliance | 47% (23%) | 90c (8c, +1025%) | 295 | List now |
-| Incense Candle | 117 Neutral | 41% (22%) | 29s 6c (2s 78c, +945%) | 32 | List now |
-| Rough Sharpening Stone | 119 Alliance | 30% (21%) | 90c (9c, +900%) | 222 | List now |
-| Embossed Leather Gloves | 114 Horde | 100% (100%) | 1g 76s (17s 85c, +886%) | 460 | List now |
-| Dry Pork Ribs | 114 Horde | 27% (13%) | 2s 99c (32c, +834%) | 710 | List now |
-| Radiant Belt | 114 Horde | 100% (56%) | 313g 37s (33g 64s, +832%) | 34 | List now |
-| Goblin Rocket Fuel | 117 Neutral | 54% (29%) | 2g 51s (32s 84c, +667%) | 625 | List now |
-| Shadow Protection Potion | 120 Horde | 53% (28%) | 90s 0c (12s 68c, +610%) | 74 | List now |
-| Holy Protection Potion | 123 Alliance | 92% (57%) | 22s 98c (3s 43c, +570%) | 36 | List now |
-| Rage Potion | 111 Alliance | 23% (15%) | 2s 97c (48c, +519%) | 1145 | List now |
-| Elixir of Giant Growth | 117 Neutral | - (40%) | 99s 95c (16s 17c, +518%) | 112 | List now |
+| Handstitched Leather Belt | 110 Alliance | 65% (42%) | 11g 64s (45s 66c, +2449%) | 50 | List now |
+| Soul Pouch | 110 Alliance | 54% (53%) | 152g 8s (6g 59s, +2206%) | 33 | List now |
+| Cloudy Stormsewn Shoes | 111 Alliance | 100% (45%) | 16g 50s (89s 74c, +1739%) | 28 | List now |
+| Handstitched Leather Vest | 110 Alliance | 100% (100%) | 7g 27s (45s 75c, +1490%) | 86 | List now |
+| Brilliant Smallfish | 117 Neutral | 48% (29%) | 15s 0c (97c, +1446%) | 258 | List now |
+| Brightcloth Cloak | 114 Horde | - (26%) | 25g 24s (1g 83s, +1273%) | 68 | List now |
+| Handful of Copper Bolts | 116 Neutral | - (50%) | 44s 0c (3s 81c, +1055%) | 80 | List now |
+| Lesser Stoneshield Potion | 123 Alliance | 45% (26%) | 69s 95c (6s 7c, +1052%) | 99 | List now |
+| Roasted Boar Meat | 119 Alliance | 47% (23%) | 90c (8c, +1025%) | 291 | List now |
+| Dark Leather Shoulders | 110 Alliance | 74% (37%) | 14g 95s (1g 34s, +1015%) | 28 | List now |
+| Rough Sharpening Stone | 120 Horde | 6% (32%) | 1s 10c (10c, +1000%) | 287 | List now |
+| Rockscale Cod | 111 Alliance | 33% (19%) | 75c (7c, +971%) | 2445 | List now |
+| Incense Candle | 117 Neutral | 41% (22%) | 29s 6c (2s 78c, +945%) | 31 | List now |
+| Azure Silk Hood | 110 Alliance | 76% (29%) | 4g 42s (42s 41c, +944%) | 478 | List now |
+| Bronze Warhammer | 110 Alliance | 100% (100%) | 29g 8s (2g 80s, +937%) | 47 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Linen Bag | 110 Alliance | 0% (100%) | 1s 98c (1g 81s, -99%) | 70 | Hold; buy to craft |
-| Brown Linen Robe | 111 Alliance | 4% (100%) | 1s 79c (1g 49s, -99%) | 65 | Hold; buy to craft |
+| Linen Bag | 110 Alliance | 0% (100%) | 1s 98c (1g 81s, -99%) | 69 | Hold; buy to craft |
+| Brown Linen Robe | 111 Alliance | 4% (100%) | 1s 79c (1g 49s, -99%) | 64 | Hold; buy to craft |
 | Copper Rod | 113 Horde | 100% (100%) | 1s 25c (86s 81c, -99%) | 40 | Hold; buy to craft |
-| Handstitched Leather Boots | 110 Alliance | 100% (100%) | 43c (26s 53c, -98%) | 31 | Hold; buy to craft |
-| Copper Chain Belt | 110 Alliance | 100% (100%) | 2s 22c (1g 27s, -98%) | 202 | Hold; buy to craft |
-| Reinforced Linen Cape | 114 Horde | 3% (100%) | 1s 65c (78s 32c, -98%) | 146 | Hold; buy to craft |
-| Flying Tiger Goggles | 110 Alliance | 100% (100%) | 4s 73c (1g 62s, -97%) | 90 | Hold; buy to craft |
-| Linen Reagent Bag | 110 Alliance | 100% (100%) | 5s 91c (1g 43s, -96%) | 115 | Hold; buy to craft |
-| Brown Linen Pants | 111 Alliance | 69% (58%) | 1s 96c (43s 90c, -96%) | 71 | Hold; buy to craft |
-| Brown Linen Pants | 114 Horde | 15% (82%) | 1s 98c (42s 8c, -95%) | 93 | Hold; buy to craft |
-| Heavy Linen Gloves | 114 Horde | 5% (100%) | 2s 0c (35s 98c, -94%) | 87 | Hold; buy to craft |
-| Reinforced Linen Cape | 110 Alliance | 100% (100%) | 2s 11c (37s 41c, -94%) | 206 | Hold; buy to craft |
+| Handstitched Leather Boots | 110 Alliance | 100% (100%) | 43c (26s 53c, -98%) | 30 | Hold; buy to craft |
+| Copper Chain Belt | 110 Alliance | 100% (100%) | 2s 22c (1g 27s, -98%) | 199 | Hold; buy to craft |
+| Reinforced Linen Cape | 114 Horde | 3% (100%) | 1s 60c (78s 32c, -98%) | 143 | Hold; buy to craft |
+| Brown Linen Pants | 111 Alliance | 69% (58%) | 1s 96c (43s 90c, -96%) | 69 | Hold; buy to craft |
+| Brown Linen Pants | 114 Horde | 16% (82%) | 1s 98c (42s 8c, -95%) | 91 | Hold; buy to craft |
+| Heavy Linen Gloves | 114 Horde | 5% (100%) | 1s 80c (34s 40c, -95%) | 90 | Hold; buy to craft |
+| Reinforced Linen Cape | 110 Alliance | 100% (100%) | 2s 11c (37s 41c, -94%) | 203 | Hold; buy to craft |
 | Flying Tiger Goggles | 113 Horde | 100% (100%) | 5s 49c (86s 37c, -94%) | 43 | Hold; buy to craft |
-| Bronze Warhammer | 110 Alliance | 1% (100%) | 15s 50c (2g 40s, -94%) | 47 | Hold; buy to craft |
 | Heavy Quiver | 110 Alliance | 100% (100%) | 23s 0c (3g 46s, -93%) | 43 | Hold; buy to craft |
+| Minor Mana Oil | 110 Alliance | 3% (90%) | 5s 59c (79s 73c, -93%) | 140 | Hold; buy to craft |
+| Fine Leather Tunic | 114 Horde | 4% (100%) | 7s 44c (1g 5s, -93%) | 49 | Hold; buy to craft |
+| Heavy Linen Gloves | 113 Horde | 5% (100%) | 3s 76c (52s 43c, -93%) | 174 | Hold; buy to craft |
 
 <!-- /markets -->
 
