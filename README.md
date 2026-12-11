@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1796988813). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1796992412). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Green Woolen Bag | 110 Alliance | 100% (71%) | 22s 78c (76s 11c, -70%) | 88 | Hold; buy to craft |
-| Dark Leather Shoulders | 110 Alliance | 100% (49%) | 74s 16c (1g 32s, -44%) | 25 | Hold; buy to craft |
-| Hillman's Cloak | 111 Alliance | 100% (72%) | 3g 26s (58s 36c, +460%) | 156 | List now |
-| Spidersilk Boots | 111 Alliance | 100% (66%) | 91s 21c (1g 7s, -15%) | 45 | Hold; buy to craft |
-| Mote of Magic | 111 Alliance | 100% (75%) | 8c (8s 64c, -99%) | 8445 | Hold; buy to craft |
-| Cloudy Stormsewn Shoes | 111 Alliance | 100% (73%) | 15s 45c (81s 58c, -81%) | 28 | Hold; buy to craft |
-| Lesser Mana Potion | 113 Horde | 100% (72%) | 33c (54c, -39%) | 1046 | Hold; buy to craft |
-| Thick Leather Ammo Pouch | 113 Horde | 100% (77%) | 65s 0c (87s 71c, -26%) | 58 | Hold; buy to craft |
-| Gyromatic Micro-Adjustor | 113 Horde | 100% (66%) | 50s 0c (88s 93c, -44%) | 65 | Hold; buy to craft |
-| Fine Leather Belt | 114 Horde | 100% (62%) | 31s 57c (7s 74c, +308%) | 475 | List now |
-| Radiant Belt | 114 Horde | 100% (64%) | 4g 98s (31g 20s, -84%) | 32 | Hold; buy to craft |
-| Brightcloth Cloak | 114 Horde | 100% (66%) | 1g 21s (1g 79s, -32%) | 65 | Hold; buy to craft |
+| Green Woolen Bag | 110 Alliance | 100% (71%) | 22s 78c (76s 11c, -70%) | 87 | Hold; buy to craft |
+| Spidersilk Boots | 111 Alliance | 100% (66%) | 92s 74c (1g 7s, -14%) | 44 | Hold; buy to craft |
+| Mote of Magic | 111 Alliance | 100% (75%) | 8c (8s 64c, -99%) | 8339 | Hold; buy to craft |
+| EZ-Thro Tru-Trigger | 111 Alliance | 100% (73%) | 1g 23s (57s 75c, +115%) | 35 | List now |
+| Cloudy Stormsewn Shoes | 111 Alliance | 100% (73%) | 24s 36c (81s 58c, -70%) | 28 | Hold; buy to craft |
+| Lesser Mana Potion | 113 Horde | 100% (71%) | 33c (54c, -39%) | 1044 | Hold; buy to craft |
+| Thick Leather Ammo Pouch | 113 Horde | 100% (77%) | 65s 0c (87s 71c, -26%) | 57 | Hold; buy to craft |
+| Fine Leather Belt | 114 Horde | 100% (62%) | 65s 90c (7s 74c, +751%) | 469 | List now |
+| Radiant Belt | 114 Horde | 100% (64%) | 5g 8s (31g 20s, -84%) | 32 | Hold; buy to craft |
+| Brightcloth Cloak | 114 Horde | 100% (66%) | 1g 21s (1g 79s, -32%) | 64 | Hold; buy to craft |
 | Lesser Troll's Blood Elixir | 116 Neutral | 100% (67%) | 69s 0c (68s 19c, +1%) | 39 | Watch |
-| Elixir of Minor Fortitude | 120 Horde | 100% (70%) | 1s 84c (65c, +183%) | 295 | List now |
-| Rugged Leather Pants | 113 Horde | 100% (50%) | 16s 47c (9s 10c, +81%) | 62 | List now |
+| Elixir of Minor Fortitude | 120 Horde | 100% (69%) | 1s 73c (66c, +162%) | 294 | List now |
+| Silver Skeleton Key | 119 Alliance | 99% (58%) | 30s 0c (4s 60c, +552%) | 55 | List now |
+| Gyromatic Micro-Adjustor | 113 Horde | 95% (64%) | 49s 99c (88s 75c, -44%) | 64 | Hold; buy to craft |
+| Rugged Leather Pants | 113 Horde | 93% (49%) | 12s 80c (9s 8c, +41%) | 61 | List now |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Crafted Solid Shot | 124 Horde | 32% (16%) | 99c (5c, +1880%) | 27714 | List now |
-| Dark Leather Cloak | 114 Horde | 100% (96%) | 2g 35s (19s 25c, +1123%) | 275 | List now |
-| Handful of Copper Bolts | 116 Neutral | - (49%) | 45s 0c (3s 98c, +1031%) | 71 | List now |
-| Rough Grinding Stone | 110 Alliance | 43% (33%) | 59c (6c, +883%) | 3263 | List now |
-| Flying Tiger Goggles | 113 Horde | 100% (100%) | 25g 4s (2g 99s, +736%) | 42 | List now |
-| Anti-Venom | 117 Neutral | 71% (40%) | 9s 85c (1s 21c, +714%) | 51 | List now |
-| Brilliant Smallfish | 119 Alliance | 23% (13%) | 60c (8c, +650%) | 877 | List now |
-| Brilliant Smallfish | 117 Neutral | 57% (32%) | 14s 85c (2s 3c, +632%) | 254 | List now |
-| Iron Buckle | 123 Alliance | 58% (37%) | 20s 0c (2s 76c, +625%) | 299 | List now |
-| Dreamless Sleep Potion | 117 Neutral | 20% (8%) | 20s 12c (3s 0c, +571%) | 60 | List now |
-| Bristle Whisker Catfish | 123 Alliance | 44% (25%) | 67c (10c, +570%) | 1019 | List now |
-| Silver Skeleton Key | 119 Alliance | 95% (58%) | 30s 66c (4s 60c, +567%) | 56 | List now |
-| Hillman's Shoulders | 111 Alliance | 81% (37%) | 1g 18s (19s 12c, +521%) | 503 | List now |
-| Woolen Cape | 113 Horde | 100% (100%) | 1g 47s (24s 52c, +502%) | 284 | List now |
-| Cleric's Elixir | 116 Neutral | 52% (27%) | 10g 0s (1g 69s, +490%) | 91 | List now |
+| Gem-studded Leather Belt | 113 Horde | - (95%) | 50g 0s (1g 70s, +2833%) | 34 | List now |
+| Flying Tiger Goggles | 113 Horde | 100% (100%) | 75g 3s (2g 99s, +2403%) | 41 | List now |
+| Crafted Solid Shot | 124 Horde | 33% (16%) | 99c (5c, +1880%) | 27365 | List now |
+| Rough Grinding Stone | 110 Alliance | 44% (33%) | 59c (6c, +883%) | 3222 | List now |
+| Dark Leather Cloak | 114 Horde | 100% (94%) | 1g 60s (18s 87c, +752%) | 279 | List now |
+| Fine Leather Belt | 114 Horde | 100% (62%) | 65s 90c (7s 74c, +751%) | 469 | List now |
+| Anti-Venom | 117 Neutral | 71% (40%) | 9s 85c (1s 21c, +714%) | 50 | List now |
+| Brilliant Smallfish | 119 Alliance | 24% (13%) | 60c (8c, +650%) | 865 | List now |
+| Brilliant Smallfish | 117 Neutral | 62% (32%) | 14s 85c (2s 3c, +632%) | 251 | List now |
+| Iron Buckle | 123 Alliance | 58% (36%) | 20s 0c (2s 85c, +602%) | 297 | List now |
+| Linen Cloak | 113 Horde | 100% (78%) | 15s 79c (2s 32c, +581%) | 21 | List now |
+| Dreamless Sleep Potion | 117 Neutral | 22% (8%) | 20s 12c (3s 0c, +571%) | 60 | List now |
+| Bristle Whisker Catfish | 123 Alliance | 44% (25%) | 67c (10c, +570%) | 1006 | List now |
+| Silver Skeleton Key | 119 Alliance | 99% (58%) | 30s 0c (4s 60c, +552%) | 55 | List now |
+| Handful of Copper Bolts | 116 Neutral | 57% (48%) | 40s 0c (6s 29c, +536%) | 75 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Small Leather Ammo Pouch | 110 Alliance | 100% (100%) | 96c (3g 21s, -100%) | 34 | Hold; buy to craft |
-| Copper Rod | 113 Horde | 100% (100%) | 67c (79s 29c, -99%) | 39 | Hold; buy to craft |
-| Mote of Magic | 111 Alliance | 100% (75%) | 8c (8s 64c, -99%) | 8445 | Hold; buy to craft |
-| Copper Rod | 110 Alliance | 100% (100%) | 99c (1g 2s, -99%) | 107 | Hold; buy to craft |
-| Brown Linen Robe | 111 Alliance | 3% (100%) | 1s 97c (1g 42s, -99%) | 60 | Hold; buy to craft |
-| Copper Chain Belt | 110 Alliance | 100% (100%) | 1s 54c (1g 5s, -99%) | 214 | Hold; buy to craft |
-| Linen Bag | 110 Alliance | 3% (100%) | 2s 4c (1g 29s, -98%) | 86 | Hold; buy to craft |
+| Small Leather Ammo Pouch | 110 Alliance | 100% (100%) | 97c (2g 99s, -100%) | 36 | Hold; buy to craft |
+| Copper Rod | 113 Horde | 100% (100%) | 67c (79s 29c, -99%) | 38 | Hold; buy to craft |
+| Mote of Magic | 111 Alliance | 100% (75%) | 8c (8s 64c, -99%) | 8339 | Hold; buy to craft |
+| Copper Rod | 110 Alliance | 100% (100%) | 99c (1g 2s, -99%) | 106 | Hold; buy to craft |
+| Brown Linen Robe | 111 Alliance | - (100%) | 1s 97c (1g 42s, -99%) | 59 | Hold; buy to craft |
+| Copper Chain Belt | 110 Alliance | 100% (100%) | 1s 54c (1g 5s, -99%) | 211 | Hold; buy to craft |
+| Linen Bag | 110 Alliance | 3% (100%) | 2s 4c (1g 29s, -98%) | 85 | Hold; buy to craft |
 | Light Leather Reagent Bag | 110 Alliance | - (100%) | 15s 98c (7g 18s, -98%) | 39 | Hold; buy to craft |
-| Embossed Leather Cloak | 114 Horde | 100% (100%) | 1s 55c (66s 66c, -98%) | 101 | Hold; buy to craft |
-| Reinforced Linen Cape | 114 Horde | 3% (100%) | 1s 58c (61s 78c, -97%) | 162 | Hold; buy to craft |
-| Gem-studded Leather Belt | 110 Alliance | 9% (100%) | 70s 30c (26g 72s, -97%) | 29 | Hold; buy to craft |
-| Runed Copper Belt | 110 Alliance | 10% (100%) | 3s 85c (1g 22s, -97%) | 92 | Hold; buy to craft |
-| Fine Leather Belt | 110 Alliance | 100% (100%) | 3s 65c (88s 9c, -96%) | 280 | Hold; buy to craft |
-| Linen Reagent Bag | 110 Alliance | 100% (100%) | 9s 82c (2g 5s, -95%) | 125 | Hold; buy to craft |
-| Copper Chain Pants | 110 Alliance | 100% (100%) | 1s 78c (37s 6c, -95%) | 145 | Hold; buy to craft |
+| Embossed Leather Cloak | 114 Horde | 100% (100%) | 1s 56c (61s 89c, -97%) | 107 | Hold; buy to craft |
+| Reinforced Linen Cape | 114 Horde | 3% (100%) | 1s 58c (61s 78c, -97%) | 160 | Hold; buy to craft |
+| Gem-studded Leather Belt | 110 Alliance | 6% (100%) | 70s 30c (26g 72s, -97%) | 29 | Hold; buy to craft |
+| Runed Copper Belt | 110 Alliance | 10% (100%) | 3s 76c (1g 21s, -97%) | 91 | Hold; buy to craft |
+| Fine Leather Belt | 110 Alliance | 100% (100%) | 3s 60c (86s 27c, -96%) | 282 | Hold; buy to craft |
+| Linen Reagent Bag | 110 Alliance | 100% (100%) | 9s 36c (2g 2s, -95%) | 125 | Hold; buy to craft |
+| Copper Chain Pants | 110 Alliance | 100% (100%) | 1s 83c (35s 36c, -95%) | 151 | Hold; buy to craft |
 
 <!-- /markets -->
 
