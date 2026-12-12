@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1797082419). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1797086011). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Herbalist's Gloves | 120 Horde | 85% (42%) | 2g 33s (58s 53c, +299%) | 26 | List now |
-| Elixir of Defense | 117 Neutral | 66% (33%) | 14s 23c (13s 0c, +9%) | 166 | List now |
-| Cured Heavy Hide | 120 Horde | 62% (28%) | 75s 0c (31s 96c, +135%) | 412 | List now |
-| Coarse Weightstone | 114 Horde | 56% (27%) | 1s 41c (1s 42c, -1%) | 3346 | Watch |
-| Basic Campfire Kit | 113 Horde | 52% (25%) | 1s 20c (80c, +50%) | 2931 | List now |
-| Lesser Troll's Blood Elixir | 110 Alliance | 50% (25%) | 3s 40c (3s 50c, -3%) | 425 | Watch |
-| Potent Anti-Venom | 113 Horde | 47% (23%) | 12s 53c (3s 20c, +292%) | 856 | List now |
-| SAF-T Dynamite | 113 Horde | 44% (20%) | 2s 47c (1s 78c, +39%) | 2486 | List now |
-| Elixir of Ogre Strength | 117 Neutral | 44% (21%) | 38s 58c (11s 28c, +242%) | 526 | List now |
-| Golden Skeleton Key | 111 Alliance | 36% (18%) | 6s 89c (3s 89c, +77%) | 220 | List now |
-| Inlaid Mithril Cylinder | 111 Alliance | 36% (17%) | 1g 69s (92s 12c, +84%) | 157 | List now |
-| Wicked Smoothie | 113 Horde | 33% (16%) | 25s 57c (16s 19c, +58%) | 1519 | List now |
-| Rough Weightstone | 114 Horde | 30% (15%) | 7c (3c, +133%) | 734 | List now |
-| Goldthorn Tea | 114 Horde | 29% (14%) | 3s 24c (2s 90c, +12%) | 968 | List now |
-| Unstable Trigger | 111 Alliance | 29% (13%) | 27s 32c (26s 76c, +2%) | 1142 | Watch |
+| Herbalist's Gloves | 120 Horde | 85% (42%) | 6g 0s (58s 53c, +925%) | 26 | List now |
+| Elixir of Defense | 117 Neutral | 66% (33%) | 13s 47c (13s 0c, +4%) | 165 | Watch |
+| Cured Heavy Hide | 120 Horde | 65% (28%) | 75s 0c (31s 96c, +135%) | 408 | List now |
+| Coarse Weightstone | 114 Horde | 57% (27%) | 1s 38c (1s 42c, -3%) | 3314 | Watch |
+| Rough Sharpening Stone | 114 Horde | 54% (25%) | 7c (4c, +75%) | 1349 | List now |
+| Basic Campfire Kit | 113 Horde | 52% (25%) | 1s 58c (80c, +98%) | 2904 | List now |
+| Lesser Troll's Blood Elixir | 110 Alliance | 51% (25%) | 3s 40c (3s 50c, -3%) | 421 | Watch |
+| Potent Anti-Venom | 113 Horde | 47% (23%) | 11s 55c (3s 20c, +261%) | 848 | List now |
+| Elixir of Ogre Strength | 117 Neutral | 44% (21%) | 37s 12c (11s 32c, +228%) | 522 | List now |
+| SAF-T Dynamite | 113 Horde | 43% (19%) | 2s 47c (1s 78c, +39%) | 2465 | List now |
+| Golden Skeleton Key | 111 Alliance | 40% (20%) | 7s 56c (3s 89c, +94%) | 218 | List now |
+| Inlaid Mithril Cylinder | 111 Alliance | 37% (17%) | 1g 69s (92s 12c, +84%) | 155 | List now |
+| Wicked Smoothie | 113 Horde | 35% (17%) | 22s 53c (16s 18c, +39%) | 1508 | List now |
+| Goldthorn Tea | 114 Horde | 29% (14%) | 3s 26c (2s 91c, +12%) | 971 | List now |
+| Unstable Trigger | 111 Alliance | 29% (13%) | 27s 51c (26s 80c, +3%) | 1190 | Watch |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Fine Leather Gloves | 113 Horde | - (63%) | 19g 95s (20s 91c, +9441%) | 48 | List now |
 | Small Leather Ammo Pouch | 113 Horde | - (54%) | 49g 4s (57s 35c, +8452%) | 20 | List now |
-| Handstitched Leather Boots | 114 Horde | - (100%) | 8g 33s (44s 18c, +1787%) | 26 | List now |
-| Rough Sharpening Stone | 117 Neutral | - (47%) | 9s 88c (67c, +1375%) | 43 | List now |
-| Mote of Magic | 110 Alliance | 58% (47%) | 1s 65c (12c, +1275%) | 3788 | List now |
-| Silver Contact | 117 Neutral | - (28%) | 10s 0c (86c, +1063%) | 232 | List now |
-| Greater Magic Wand | 110 Alliance | - (100%) | 3g 35s (30s 84c, +988%) | 166 | List now |
-| Lesser Mana Oil | 113 Horde | - (39%) | 3g 49s (36s 56c, +856%) | 511 | List now |
-| Rough Weightstone | 120 Horde | - (37%) | 95c (11c, +764%) | 74 | List now |
-| Lesser Mana Potion | 120 Horde | 74% (39%) | 6s 85c (81c, +746%) | 300 | List now |
-| Toughened Leather Gloves | 111 Alliance | - (99%) | 14g 85s (1g 92s, +672%) | 127 | List now |
-| Roasted Boar Meat | 114 Horde | 28% (20%) | 2s 0c (31c, +545%) | 1003 | List now |
-| Copper Rod | 123 Alliance | - (29%) | 8s 36c (1s 33c, +529%) | 21 | List now |
-| Minor Troll's Blood Elixir | 123 Alliance | - (52%) | 6s 85c (1s 10c, +523%) | 214 | List now |
-| Heavy Quiver | 114 Horde | - (34%) | 80s 88c (13s 9c, +518%) | 43 | List now |
+| Rough Weightstone | 114 Horde | 29% (15%) | 65c (3c, +2067%) | 727 | List now |
+| Mote of Magic | 110 Alliance | 58% (47%) | 1s 97c (12c, +1542%) | 3753 | List now |
+| Great Rage Potion | 119 Alliance | 43% (23%) | 38s 54c (3s 72c, +936%) | 323 | List now |
+| Herbalist's Gloves | 120 Horde | 85% (42%) | 6g 0s (58s 53c, +925%) | 26 | List now |
+| Lesser Mana Oil | 113 Horde | - (39%) | 3g 49s (36s 56c, +856%) | 507 | List now |
+| Linen Boots | 110 Alliance | - (65%) | 1g 33s (14s 28c, +836%) | 23 | List now |
+| Toughened Leather Gloves | 111 Alliance | - (99%) | 14g 85s (1g 92s, +672%) | 125 | List now |
+| Novice's Practice Wand | 119 Alliance | - (33%) | 10s 72c (1s 39c, +671%) | 26 | List now |
+| Rough Weightstone | 120 Horde | - (36%) | 92c (12c, +667%) | 74 | List now |
+| Copper Rod | 123 Alliance | - (29%) | 9s 71c (1s 33c, +630%) | 21 | List now |
+| Woolen Bag | 113 Horde | - (100%) | 1g 32s (18s 62c, +613%) | 75 | List now |
+| Linen Reagent Bag | 113 Horde | - (92%) | 1g 3s (15s 65c, +564%) | 140 | List now |
+| Lesser Mana Potion | 120 Horde | 72% (39%) | 6s 66c (1s 2c, +553%) | 309 | List now |
+| Charred Wolf Meat | 110 Alliance | - (13%) | 39c (6c, +550%) | 540 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
+| Lesser Magic Wand | 110 Alliance | - (100%) | 1s 59c (2g 84s, -99%) | 217 | Hold; buy to craft |
+| Handstitched Leather Boots | 114 Horde | - (100%) | 29c (44s 18c, -99%) | 26 | Hold; buy to craft |
+| Copper Rod | 110 Alliance | - (100%) | 1s 0c (1g 2s, -99%) | 114 | Hold; buy to craft |
 | Copper Rod | 113 Horde | - (100%) | 54c (54s 77c, -99%) | 42 | Hold; buy to craft |
-| Mote of Magic | 111 Alliance | 23% (67%) | 12c (7s 86c, -98%) | 6983 | Hold; buy to craft |
+| Linen Bag | 110 Alliance | - (100%) | 2s 2c (1g 47s, -99%) | 80 | Hold; buy to craft |
+| Mote of Magic | 111 Alliance | 23% (67%) | 12c (7s 86c, -98%) | 6917 | Hold; buy to craft |
 | Brown Linen Robe | 111 Alliance | - (100%) | 1s 91c (93s 46c, -98%) | 69 | Hold; buy to craft |
-| Copper Chain Belt | 110 Alliance | - (100%) | 1s 90c (92s 49c, -98%) | 189 | Hold; buy to craft |
-| Gem-studded Leather Belt | 110 Alliance | - (100%) | 50s 46c (19g 23s, -97%) | 31 | Hold; buy to craft |
+| Copper Chain Belt | 110 Alliance | - (100%) | 1s 90c (92s 27c, -98%) | 188 | Hold; buy to craft |
+| Gem-studded Leather Belt | 110 Alliance | - (100%) | 50s 46c (18g 95s, -97%) | 31 | Hold; buy to craft |
+| Practice Lock | 110 Alliance | - (100%) | 1s 4c (36s 89c, -97%) | 133 | Hold; buy to craft |
 | Small Leather Ammo Pouch | 110 Alliance | - (100%) | 6s 9c (2g 12s, -97%) | 39 | Hold; buy to craft |
-| Heavy Linen Gloves | 113 Horde | - (100%) | 2s 78c (85s 90c, -97%) | 155 | Hold; buy to craft |
-| Light Leather Reagent Bag | 110 Alliance | - (100%) | 14s 85c (4g 11s, -96%) | 53 | Hold; buy to craft |
-| Embossed Leather Cloak | 114 Horde | - (91%) | 1s 61c (44s 22c, -96%) | 115 | Hold; buy to craft |
-| Reinforced Linen Cape | 114 Horde | - (98%) | 1s 62c (43s 83c, -96%) | 173 | Hold; buy to craft |
-| Anvil | 124 Horde | - (29%) | 1s 0c (26s 1c, -96%) | 28 | Hold; buy to craft |
-| Brown Linen Robe | 114 Horde | - (100%) | 2s 0c (44s 7c, -95%) | 49 | Hold; buy to craft |
-| Runed Copper Belt | 110 Alliance | - (100%) | 3s 44c (73s 99c, -95%) | 116 | Hold; buy to craft |
-| Handstitched Leather Boots | 110 Alliance | - (100%) | 1s 0c (20s 96c, -95%) | 26 | Hold; buy to craft |
-| Heavy Leather Ammo Pouch | 110 Alliance | - (100%) | 14s 24c (2g 61s, -95%) | 23 | Hold; buy to craft |
+| Heavy Linen Gloves | 113 Horde | - (100%) | 2s 89c (85s 90c, -97%) | 153 | Hold; buy to craft |
+| Light Leather Reagent Bag | 110 Alliance | - (100%) | 14s 85c (4g 11s, -96%) | 52 | Hold; buy to craft |
+| Embossed Leather Cloak | 114 Horde | - (91%) | 1s 61c (44s 22c, -96%) | 114 | Hold; buy to craft |
+| Reinforced Linen Cape | 114 Horde | - (97%) | 1s 63c (42s 90c, -96%) | 176 | Hold; buy to craft |
 
 <!-- /markets -->
 
