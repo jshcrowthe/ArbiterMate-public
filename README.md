@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1797129231). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1797132825). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Greater Healing Potion | 117 Neutral | 59% (28%) | 8s 55c (2s 82c, +203%) | 261 | List now |
-| Coarse Weightstone | 114 Horde | 57% (25%) | 1s 8c (1s 40c, -23%) | 3098 | Hold; buy to craft |
-| Rough Sharpening Stone | 114 Horde | 56% (27%) | 7c (5c, +40%) | 1447 | List now |
-| Nightfin Soup | 116 Neutral | 56% (27%) | 5s 90c (4s 30c, +37%) | 476 | List now |
-| Potent Anti-Venom | 113 Horde | 48% (22%) | 10s 20c (3s 64c, +180%) | 810 | List now |
-| Elixir of Lesser Fortitude | 117 Neutral | 47% (21%) | 9s 99c (20s 69c, -52%) | 174 | Hold; buy to craft |
-| Lesser Troll's Blood Elixir | 120 Horde | 45% (19%) | 16s 60c (9s 38c, +77%) | 187 | List now |
-| Explosive Sheep | 111 Alliance | 43% (21%) | 51s 32c (17s 67c, +190%) | 250 | List now |
-| Rainbow Fin Albacore | 113 Horde | 40% (17%) | 1s 51c (58c, +160%) | 2584 | List now |
-| Inlaid Mithril Cylinder | 111 Alliance | 37% (16%) | 86s 10c (91s 95c, -6%) | 156 | Hold; buy to craft |
-| Wicked Smoothie | 113 Horde | 37% (17%) | 16s 71c (16s 2c, +4%) | 1668 | Watch |
-| Solid Sharpening Stone | 123 Alliance | 36% (17%) | 12s 81c (4s 10c, +212%) | 1424 | List now |
-| Mystic Heavy Armor Kit | 113 Horde | 34% (16%) | 24s 38c (10s 53c, +132%) | 408 | List now |
-| EZ-Thro Grenade | 110 Alliance | 34% (17%) | 32s 47c (35s 44c, -8%) | 639 | Hold; buy to craft |
-| Elixir of Minor Spirit | 113 Horde | 33% (16%) | 4s 80c (5s 61c, -14%) | 393 | Hold; buy to craft |
+| Greater Healing Potion | 117 Neutral | 59% (28%) | 5s 76c (2s 85c, +102%) | 262 | List now |
+| Rough Sharpening Stone | 114 Horde | 56% (27%) | 7c (5c, +40%) | 1435 | List now |
+| Potent Anti-Venom | 113 Horde | 48% (22%) | 10s 6c (3s 66c, +175%) | 806 | List now |
+| Elixir of Lesser Fortitude | 117 Neutral | 47% (21%) | 11s 72c (20s 69c, -43%) | 172 | Hold; buy to craft |
+| Lesser Troll's Blood Elixir | 120 Horde | 46% (19%) | 8s 88c (9s 38c, -5%) | 185 | Hold; buy to craft |
+| Rainbow Fin Albacore | 113 Horde | 42% (17%) | 1s 51c (58c, +160%) | 2562 | List now |
+| Explosive Sheep | 111 Alliance | 42% (21%) | 71s 90c (17s 77c, +305%) | 248 | List now |
+| Solid Sharpening Stone | 123 Alliance | 36% (17%) | 12s 56c (4s 10c, +206%) | 1412 | List now |
+| EZ-Thro Grenade | 110 Alliance | 34% (17%) | 32s 83c (35s 29c, -7%) | 673 | Hold; buy to craft |
+| Unstable Trigger | 124 Horde | 33% (15%) | 32s 98c (28s 82c, +14%) | 224 | List now |
+| Mystic Heavy Armor Kit | 113 Horde | 33% (16%) | 20s 80c (10s 54c, +97%) | 405 | List now |
+| Elixir of Minor Spirit | 113 Horde | 33% (16%) | 4s 80c (5s 61c, -14%) | 392 | Hold; buy to craft |
+| Thorium Shells | 123 Alliance | 32% (16%) | 40c (37c, +8%) | 54439 | List now |
+| Solid Grinding Stone | 111 Alliance | 32% (14%) | 6s 55c (7s 96c, -18%) | 1653 | Hold; buy to craft |
+| Crafted Heavy Shot | 119 Alliance | 31% (15%) | 2c (1c, +100%) | 45509 | List now |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Woolen Bag | 110 Alliance | - (60%) | 21g 46s (41s 89c, +5024%) | 82 | List now |
-| Simple Kilt | 110 Alliance | - (100%) | 23g 9s (81s 80c, +2723%) | 96 | List now |
-| Light Armor Kit | 124 Horde | - (25%) | 7s 64c (30c, +2447%) | 107 | List now |
-| Green Woolen Bag | 110 Alliance | - (87%) | 41g 12s (1g 69s, +2326%) | 84 | List now |
-| Light Leather Quiver | 110 Alliance | - (100%) | 72g 57s (3g 85s, +1783%) | 27 | List now |
-| Mote of Magic | 119 Alliance | 53% (34%) | 87c (5c, +1640%) | 512 | List now |
-| Smoked Sagefish | 116 Neutral | - (22%) | 99s 94c (6s 12c, +1533%) | 194 | List now |
-| Dark Leather Pants | 111 Alliance | - (57%) | 2g 52s (16s 41c, +1442%) | 81 | List now |
-| Copper Rod | 110 Alliance | - (100%) | 16g 67s (1g 25s, +1232%) | 108 | List now |
-| Hillman's Shoulders | 110 Alliance | - (100%) | 6g 41s (53s 25c, +1105%) | 515 | List now |
-| Mechanical Squirrel Box | 111 Alliance | - (20%) | 1g 20s (11s 71c, +925%) | 37 | List now |
+| Woolen Bag | 110 Alliance | - (60%) | 21g 46s (41s 89c, +5024%) | 81 | List now |
+| Simple Kilt | 110 Alliance | - (100%) | 23g 9s (81s 80c, +2723%) | 95 | List now |
+| Light Armor Kit | 124 Horde | - (25%) | 7s 64c (30c, +2447%) | 106 | List now |
+| Smoked Sagefish | 116 Neutral | - (22%) | 99s 94c (6s 12c, +1533%) | 193 | List now |
+| Dark Leather Pants | 111 Alliance | - (57%) | 2g 52s (16s 41c, +1442%) | 80 | List now |
+| Light Leather Quiver | 110 Alliance | - (100%) | 46g 18s (3g 74s, +1134%) | 28 | List now |
+| Mote of Magic | 119 Alliance | 100% (52%) | 59c (5c, +1080%) | 516 | List now |
+| Mechanical Squirrel Box | 111 Alliance | - (20%) | 1g 20s (11s 71c, +925%) | 36 | List now |
 | Soul Pouch | 110 Alliance | - (56%) | 74g 59s (7g 42s, +905%) | 39 | List now |
-| Clever Poultice | 114 Horde | - (21%) | 24s 99c (2s 61c, +857%) | 224 | List now |
-| Hi-Impact Mithril Slugs | 123 Alliance | - (17%) | 34c (4c, +750%) | 18629 | List now |
-| Crimson Silk Vest | 114 Horde | - (71%) | 2g 14s (29s 64c, +623%) | 147 | List now |
+| Hillman's Shoulders | 110 Alliance | - (100%) | 4g 55s (52s 36c, +770%) | 522 | List now |
+| Copper Rod | 110 Alliance | - (100%) | 10g 72s (1g 24s, +765%) | 108 | List now |
+| Hi-Impact Mithril Slugs | 123 Alliance | - (17%) | 34c (4c, +750%) | 18471 | List now |
+| Green Woolen Bag | 110 Alliance | - (97%) | 11g 76s (1g 59s, +636%) | 89 | List now |
+| Crimson Silk Vest | 114 Horde | - (71%) | 2g 14s (29s 64c, +623%) | 146 | List now |
+| Linen Cloak | 113 Horde | - (100%) | 34s 2c (4s 74c, +618%) | 21 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Handstitched Leather Cloak | 114 Horde | - (100%) | 33c (85s 80c, -100%) | 24 | Hold; buy to craft |
-| Linen Bag | 110 Alliance | - (100%) | 1s 98c (1g 45s, -99%) | 73 | Hold; buy to craft |
-| Light Leather Bracers | 119 Alliance | - (100%) | 1s 89c (1g 35s, -99%) | 25 | Hold; buy to craft |
-| Heavy Linen Gloves | 110 Alliance | - (100%) | 2s 39c (1g 33s, -98%) | 95 | Hold; buy to craft |
-| Rough Copper Vest | 111 Alliance | - (100%) | 1s 79c (63s 11c, -97%) | 66 | Hold; buy to craft |
-| Mote of Magic | 111 Alliance | 86% (75%) | 19c (6s 3c, -97%) | 8154 | Hold; buy to craft |
-| Reinforced Linen Cape | 114 Horde | - (94%) | 1s 40c (41s 20c, -97%) | 164 | Hold; buy to craft |
-| Linen Reagent Bag | 110 Alliance | - (100%) | 5s 68c (1g 62s, -97%) | 106 | Hold; buy to craft |
-| Heavy Linen Gloves | 113 Horde | - (100%) | 2s 93c (77s 59c, -96%) | 153 | Hold; buy to craft |
-| Light Leather Reagent Bag | 110 Alliance | - (100%) | 14s 78c (3g 57s, -96%) | 54 | Hold; buy to craft |
-| Flying Tiger Goggles | 113 Horde | - (100%) | 4s 80c (1g 15s, -96%) | 83 | Hold; buy to craft |
-| Embossed Leather Cloak | 114 Horde | - (88%) | 1s 67c (38s 69c, -96%) | 118 | Hold; buy to craft |
+| Linen Bag | 110 Alliance | - (100%) | 1s 98c (1g 45s, -99%) | 72 | Hold; buy to craft |
+| Light Leather Bracers | 119 Alliance | - (100%) | 1s 89c (1g 34s, -99%) | 25 | Hold; buy to craft |
+| Heavy Linen Gloves | 110 Alliance | 100% (99%) | 2s 44c (1g 31s, -98%) | 96 | Hold; buy to craft |
+| Rough Copper Vest | 111 Alliance | - (100%) | 1s 79c (63s 11c, -97%) | 65 | Hold; buy to craft |
+| Mote of Magic | 111 Alliance | 88% (75%) | 19c (6s 3c, -97%) | 8085 | Hold; buy to craft |
+| Reinforced Linen Cape | 114 Horde | - (93%) | 1s 41c (40s 62c, -97%) | 165 | Hold; buy to craft |
+| Linen Reagent Bag | 110 Alliance | - (100%) | 5s 86c (1g 62s, -96%) | 105 | Hold; buy to craft |
+| Heavy Linen Gloves | 113 Horde | - (100%) | 2s 93c (76s 61c, -96%) | 154 | Hold; buy to craft |
+| Flying Tiger Goggles | 113 Horde | - (100%) | 4s 70c (1g 12s, -96%) | 85 | Hold; buy to craft |
+| Light Leather Reagent Bag | 110 Alliance | - (100%) | 14s 79c (3g 47s, -96%) | 55 | Hold; buy to craft |
+| Embossed Leather Cloak | 114 Horde | - (88%) | 1s 67c (38s 69c, -96%) | 117 | Hold; buy to craft |
 | Small Leather Ammo Pouch | 113 Horde | - (73%) | 2s 24c (44s 99c, -95%) | 23 | Hold; buy to craft |
 | Brown Linen Robe | 114 Horde | - (100%) | 1s 94c (35s 96c, -95%) | 54 | Hold; buy to craft |
-| Lesser Wizard's Robe | 110 Alliance | - (100%) | 15s 0c (2g 47s, -94%) | 75 | Hold; buy to craft |
+| Lesser Wizard's Robe | 110 Alliance | - (100%) | 15s 0c (2g 47s, -94%) | 74 | Hold; buy to craft |
+| Gem-studded Leather Belt | 110 Alliance | - (100%) | 1g 10s (17g 96s, -94%) | 29 | Hold; buy to craft |
 
 <!-- /markets -->
 
