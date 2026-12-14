@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1797262435). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1797266041). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Aquadynamic Fish Attractor | 110 Alliance | 99% (40%) | 5s 56c (3s 42c, +63%) | 2736 | List now |
-| Rough Grinding Stone | 123 Alliance | 85% (40%) | 9c (8c, +12%) | 525 | List now |
-| Draught of Detect Demon | 114 Horde | 82% (36%) | 34s 39c (23s 17c, +48%) | 254 | List now |
-| Aquadynamic Fish Attractor | 111 Alliance | 81% (34%) | 4s 64c (2s 69c, +72%) | 2763 | List now |
-| Elixir of Minor Defense | 110 Alliance | 77% (35%) | 5c (5c, +0%) | 2123 | Watch |
-| Bronze Tube | 117 Neutral | 70% (31%) | 16s 84c (16s 41c, +3%) | 181 | Watch |
-| Basic Campfire Kit | 117 Neutral | 66% (27%) | 6s 46c (1s 40c, +361%) | 1644 | List now |
-| Gyrochronatom | 119 Alliance | 65% (26%) | 14s 76c (10s 33c, +43%) | 160 | List now |
-| Nature Protection Potion | 111 Alliance | 63% (28%) | 3s 0c (3s 72c, -19%) | 1600 | Hold; buy to craft |
-| Heavy Crocolisk Stew | 111 Alliance | 57% (26%) | 11s 39c (5s 71c, +99%) | 698 | List now |
-| Great Rage Potion | 110 Alliance | 54% (24%) | 8s 6c (5s 0c, +61%) | 1003 | List now |
-| Baked Salmon | 116 Neutral | 53% (20%) | 16s 49c (12s 23c, +35%) | 955 | List now |
-| Goblin Rocket Fuel | 119 Alliance | 53% (20%) | 59s 95c (21s 93c, +173%) | 442 | List now |
-| White Swashbuckler's Shirt | 113 Horde | 50% (23%) | 8s 0c (27s 9c, -70%) | 20 | Hold; buy to craft |
-| Redridge Goulash | 110 Alliance | 48% (22%) | 2s 22c (1s 98c, +12%) | 197 | List now |
+| Aquadynamic Fish Attractor | 110 Alliance | 99% (40%) | 4s 77c (3s 44c, +39%) | 2766 | List now |
+| Rough Grinding Stone | 123 Alliance | 85% (40%) | 9c (8c, +12%) | 522 | List now |
+| Aquadynamic Fish Attractor | 111 Alliance | 83% (34%) | 7s 27c (2s 69c, +170%) | 2746 | List now |
+| Draught of Detect Demon | 114 Horde | 82% (36%) | 73s 8c (23s 63c, +209%) | 254 | List now |
+| Elixir of Minor Defense | 110 Alliance | 77% (35%) | 5c (5c, +0%) | 2127 | Watch |
+| Bronze Tube | 117 Neutral | 73% (31%) | 20s 0c (16s 41c, +22%) | 180 | List now |
+| Thorium Bar | 110 Alliance | 70% (29%) | 16s 10c (14s 53c, +11%) | 9464 | List now |
+| Gyrochronatom | 119 Alliance | 65% (26%) | 14s 68c (10s 34c, +42%) | 160 | List now |
+| Basic Campfire Kit | 117 Neutral | 64% (27%) | 6s 45c (1s 40c, +361%) | 1633 | List now |
+| Nature Protection Potion | 111 Alliance | 63% (28%) | 3s 0c (3s 72c, -19%) | 1590 | Hold; buy to craft |
+| Spinefin Halibut | 113 Horde | 59% (29%) | 50s 66c (74s 62c, -32%) | 43 | Hold; buy to craft |
+| Heavy Crocolisk Stew | 111 Alliance | 55% (26%) | 9s 46c (5s 72c, +65%) | 694 | List now |
+| Great Rage Potion | 110 Alliance | 54% (24%) | 7s 81c (5s 0c, +56%) | 997 | List now |
+| Baked Salmon | 116 Neutral | 53% (20%) | 16s 49c (12s 25c, +35%) | 954 | List now |
+| Redridge Goulash | 110 Alliance | 48% (22%) | 2s 12c (1s 98c, +7%) | 195 | List now |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Crafted Light Shot | 117 Neutral | - (16%) | 1s 0c (3c, +3233%) | 2208 | List now |
-| Elixir of Minor Fortitude | 123 Alliance | - (32%) | 35s 0c (1s 86c, +1782%) | 527 | List now |
-| Embossed Leather Gloves | 123 Alliance | - (91%) | 77s 62c (4s 20c, +1748%) | 172 | List now |
-| Rainbow Fin Albacore | 117 Neutral | - (17%) | 13s 99c (93c, +1404%) | 221 | List now |
-| Mote of Magic | 119 Alliance | 100% (59%) | 1s 29c (10c, +1190%) | 479 | List now |
-| Rockscale Cod | 111 Alliance | 37% (22%) | 86c (7c, +1129%) | 2469 | List now |
-| Copper Chain Belt | 123 Alliance | - (96%) | 1g 80s (16s 45c, +998%) | 28 | List now |
-| Mithril Spurs | 114 Horde | - (26%) | 32s 89c (3s 4c, +982%) | 408 | List now |
-| Smoked Bear Meat | 111 Alliance | - (32%) | 4s 0c (39c, +926%) | 275 | List now |
-| Draught of Detect Lesser Invisibility | 110 Alliance | - (13%) | 19s 88c (2s 14c, +829%) | 116 | List now |
-| Dreamweave Vest | 111 Alliance | - (30%) | 55g 99s (6g 53s, +757%) | 24 | List now |
-| Dreamless Sleep Potion | 117 Neutral | - (27%) | 49s 99c (6s 59c, +659%) | 59 | List now |
-| Great Rage Potion | 119 Alliance | - (25%) | 23s 98c (3s 64c, +559%) | 293 | List now |
-| Undermine Clam Chowder | 123 Alliance | - (14%) | 16s 34c (2s 52c, +548%) | 403 | List now |
-| Hi-Impact Mithril Slugs | 116 Neutral | - (36%) | 64c (10c, +540%) | 23209 | List now |
+| Crafted Light Shot | 117 Neutral | - (16%) | 1s 0c (3c, +3233%) | 2194 | List now |
+| Copper Chain Belt | 123 Alliance | - (96%) | 5g 2s (16s 45c, +2953%) | 28 | List now |
+| Runic Leather Gauntlets | 110 Alliance | - (41%) | 50g 88s (2g 33s, +2078%) | 22 | List now |
+| Embossed Leather Gloves | 123 Alliance | - (91%) | 82s 50c (4s 20c, +1864%) | 171 | List now |
+| Elixir of Minor Fortitude | 123 Alliance | - (32%) | 35s 0c (1s 86c, +1782%) | 523 | List now |
+| Rainbow Fin Albacore | 117 Neutral | - (17%) | 13s 99c (93c, +1404%) | 220 | List now |
+| Mote of Magic | 119 Alliance | 100% (59%) | 1s 29c (10c, +1190%) | 476 | List now |
+| Greater Magic Wand | 111 Alliance | - (43%) | 1g 74s (15s 4c, +1063%) | 170 | List now |
+| Rockscale Cod | 111 Alliance | 37% (22%) | 77c (7c, +1000%) | 2455 | List now |
+| Rough Bronze Leggings | 113 Horde | - (71%) | 1g 92s (17s 86c, +979%) | 440 | List now |
+| Smoked Bear Meat | 111 Alliance | - (32%) | 4s 0c (39c, +926%) | 273 | List now |
+| Dreamweave Vest | 111 Alliance | - (30%) | 61g 27s (6g 53s, +838%) | 24 | List now |
+| Draught of Detect Lesser Invisibility | 110 Alliance | - (13%) | 19s 36c (2s 25c, +760%) | 116 | List now |
+| Mithril Spurs | 114 Horde | - (26%) | 25s 59c (3s 4c, +742%) | 405 | List now |
+| Mithril Gyro-Shot | 114 Horde | 31% (18%) | 99c (13c, +662%) | 73789 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Copper Rod | 110 Alliance | - (100%) | 50c (1g 2s, -100%) | 100 | Hold; buy to craft |
-| Light Leather Quiver | 110 Alliance | - (100%) | 1s 75c (2g 92s, -99%) | 27 | Hold; buy to craft |
-| Copper Chain Pants | 124 Horde | - (97%) | 1s 99c (2g 36s, -99%) | 27 | Hold; buy to craft |
-| Copper Rod | 113 Horde | - (100%) | 35c (32s 33c, -99%) | 49 | Hold; buy to craft |
+| Copper Rod | 110 Alliance | - (100%) | 54c (1g 1s, -99%) | 101 | Hold; buy to craft |
+| Copper Chain Pants | 124 Horde | - (96%) | 2s 6c (2g 35s, -99%) | 27 | Hold; buy to craft |
+| Copper Rod | 113 Horde | 5% (100%) | 35c (30s 62c, -99%) | 52 | Hold; buy to craft |
 | Handstitched Leather Boots | 114 Horde | - (100%) | 30c (25s 6c, -99%) | 31 | Hold; buy to craft |
-| Mote of Magic | 111 Alliance | 21% (67%) | 10c (5s 38c, -98%) | 6974 | Hold; buy to craft |
+| Mote of Magic | 111 Alliance | 20% (67%) | 10c (5s 37c, -98%) | 6931 | Hold; buy to craft |
+| Embossed Leather Gloves | 110 Alliance | - (100%) | 1s 57c (81s 46c, -98%) | 506 | Hold; buy to craft |
 | White Linen Robe | 114 Horde | - (100%) | 2s 69c (1g 39s, -98%) | 24 | Hold; buy to craft |
-| Embossed Leather Gloves | 110 Alliance | - (100%) | 1s 58c (81s 46c, -98%) | 510 | Hold; buy to craft |
-| Copper Chain Belt | 110 Alliance | - (100%) | 1s 94c (97s 72c, -98%) | 179 | Hold; buy to craft |
-| Heavy Linen Gloves | 110 Alliance | - (100%) | 2s 31c (1g 0s, -98%) | 102 | Hold; buy to craft |
-| Linen Bag | 110 Alliance | - (100%) | 1s 99c (72s 75c, -97%) | 112 | Hold; buy to craft |
-| Brown Linen Robe | 111 Alliance | - (100%) | 1s 76c (62s 70c, -97%) | 70 | Hold; buy to craft |
-| Handstitched Leather Vest | 114 Horde | - (100%) | 1s 78c (57s 98c, -97%) | 178 | Hold; buy to craft |
-| Rough Copper Vest | 111 Alliance | - (100%) | 1s 53c (48s 71c, -97%) | 65 | Hold; buy to craft |
-| Bronze Shortsword | 113 Horde | 100% (100%) | 11s 99c (3g 62s, -97%) | 32 | Hold; buy to craft |
+| Copper Chain Belt | 110 Alliance | - (100%) | 1s 94c (97s 47c, -98%) | 178 | Hold; buy to craft |
+| Heavy Linen Gloves | 110 Alliance | - (100%) | 2s 31c (1g 0s, -98%) | 101 | Hold; buy to craft |
+| Brown Linen Robe | 111 Alliance | - (100%) | 1s 54c (62s 70c, -98%) | 70 | Hold; buy to craft |
+| Linen Bag | 110 Alliance | - (100%) | 1s 99c (72s 75c, -97%) | 111 | Hold; buy to craft |
+| Rough Copper Vest | 111 Alliance | - (100%) | 1s 59c (47s 83c, -97%) | 66 | Hold; buy to craft |
+| Bronze Shortsword | 113 Horde | 100% (100%) | 11s 99c (3g 59s, -97%) | 32 | Hold; buy to craft |
+| Handstitched Leather Vest | 114 Horde | - (100%) | 1s 95c (57s 98c, -97%) | 177 | Hold; buy to craft |
+| Arclight Spanner | 110 Alliance | - (100%) | 2s 85c (84s 1c, -97%) | 27 | Hold; buy to craft |
 
 <!-- /markets -->
 
