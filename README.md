@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1797467666). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1797471228). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Silver Skeleton Key | 113 Horde | 96% (37%) | 3s 46c (82c, +322%) | 324 | List now |
-| Iron Buckle | 114 Horde | 87% (37%) | 3s 83c (2s 21c, +73%) | 1053 | List now |
-| Bat Hachee | 111 Alliance | 76% (32%) | 15s 69c (12s 75c, +23%) | 2053 | List now |
-| Root Tea | 114 Horde | 70% (28%) | 7s 25c (9s 34c, -22%) | 269 | Hold; buy to craft |
-| Catseye Draught | 124 Horde | 70% (26%) | 18s 77c (13s 67c, +37%) | 122 | List now |
+| Silver Skeleton Key | 113 Horde | 96% (37%) | 6s 54c (82c, +698%) | 324 | List now |
+| Iron Buckle | 123 Alliance | 87% (38%) | 10s 26c (3s 89c, +164%) | 228 | List now |
+| Iron Buckle | 114 Horde | 87% (37%) | 3s 83c (2s 21c, +73%) | 1046 | List now |
+| Fish Bowl | 123 Alliance | 81% (32%) | 10s 68c (1s 97c, +442%) | 516 | List now |
+| Bat Hachee | 111 Alliance | 74% (32%) | 15s 79c (12s 76c, +24%) | 2051 | List now |
+| Root Tea | 114 Horde | 68% (27%) | 7s 56c (9s 33c, -19%) | 272 | Hold; buy to craft |
+| Catseye Draught | 124 Horde | 67% (26%) | 19s 73c (13s 68c, +44%) | 122 | List now |
 | Sagefish Delight | 113 Horde | 66% (26%) | 4s 17c (3s 6c, +36%) | 1220 | List now |
-| Silver Bar | 111 Alliance | 65% (26%) | 10s 26c (7s 74c, +33%) | 2421 | List now |
-| Cooked Glossy Mightfish | 114 Horde | 62% (26%) | 1s 90c (2s 13c, -11%) | 3944 | Hold; buy to craft |
-| Handful of Copper Bolts | 119 Alliance | 54% (27%) | 1s 21c (1s 48c, -18%) | 693 | Hold; buy to craft |
-| Catseye Draught | 113 Horde | 52% (23%) | 16s 99c (16s 61c, +2%) | 563 | Watch |
-| Hi-Explosive Bomb | 110 Alliance | 49% (22%) | 49s 52c (9s 56c, +418%) | 826 | List now |
-| Heavy Leather Ball | 113 Horde | 49% (21%) | 26s 19c (7s 93c, +230%) | 132 | List now |
-| Ez-Thro Dynamite | 119 Alliance | 48% (23%) | 5s 90c (5s 12c, +15%) | 113 | List now |
-| Viridian Dye | 123 Alliance | 47% (18%) | 79s 99c (28s 26c, +183%) | 358 | List now |
-| Pearl-clasped Cloak | 110 Alliance | 47% (22%) | 6s 4c (8s 97c, -33%) | 35 | Hold; buy to craft |
+| Copper Modulator | 123 Alliance | 64% (31%) | 4s 98c (5s 4c, -1%) | 199 | Watch |
+| Silver Bar | 111 Alliance | 63% (26%) | 7s 43c (7s 74c, -4%) | 2455 | Watch |
+| Cooked Glossy Mightfish | 114 Horde | 60% (26%) | 1s 89c (2s 12c, -11%) | 4039 | Hold; buy to craft |
+| Iron Buckle | 120 Horde | 58% (25%) | 20s 43c (4s 93c, +314%) | 284 | List now |
+| Handful of Copper Bolts | 119 Alliance | 56% (27%) | 1s 21c (1s 49c, -19%) | 677 | Hold; buy to craft |
+| Catseye Draught | 113 Horde | 52% (23%) | 17s 16c (16s 61c, +3%) | 565 | Watch |
+| Heavy Leather Ball | 113 Horde | 50% (21%) | 25s 25c (7s 93c, +218%) | 131 | List now |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Azure Silk Pants | 114 Horde | - (43%) | 14g 29s (32s 37c, +4315%) | 59 | List now |
+| Brown Linen Pants | 111 Alliance | - (49%) | 10g 2s (26s 9c, +3741%) | 78 | List now |
 | Embossed Leather Cloak | 114 Horde | - (100%) | 15g 0s (40s 77c, +3580%) | 136 | List now |
-| Crafted Solid Shot | 117 Neutral | - (36%) | 2s 2c (6c, +3267%) | 76288 | List now |
-| Copper Chain Boots | 114 Horde | - (99%) | 7g 65s (50s 35c, +1420%) | 35 | List now |
+| Crafted Solid Shot | 117 Neutral | - (36%) | 2s 2c (6c, +3267%) | 71330 | List now |
+| Stonescale Oil | 117 Neutral | 43% (32%) | 80s 0c (3s 2c, +2549%) | 2524 | List now |
+| Copper Chain Boots | 114 Horde | - (99%) | 7g 65s (51s 6c, +1399%) | 34 | List now |
+| Patterned Bronze Bracers | 119 Alliance | - (71%) | 7g 18s (48s 5c, +1395%) | 34 | List now |
 | Copper Bracers | 110 Alliance | - (70%) | 10s 82c (1s 2c, +961%) | 70 | List now |
 | Brown Linen Robe | 111 Alliance | - (100%) | 14g 71s (1g 41s, +937%) | 60 | List now |
-| Patterned Bronze Bracers | 119 Alliance | - (71%) | 4g 80s (48s 5c, +901%) | 34 | List now |
 | Mote of Magic | 117 Neutral | - (23%) | 1s 0c (12c, +733%) | 323 | List now |
 | Coarse Blasting Powder | 116 Neutral | - (17%) | 29s 99c (3s 69c, +713%) | 127 | List now |
-| Basic Campfire Kit | 119 Alliance | 29% (18%) | 7s 30c (1s 3c, +609%) | 541 | List now |
-| Brown Linen Pants | 111 Alliance | - (49%) | 1g 74s (26s 9c, +568%) | 78 | List now |
-| Toughened Leather Gloves | 114 Horde | - (95%) | 4g 59s (69s 38c, +562%) | 108 | List now |
-| Longjaw Mud Snapper | 119 Alliance | 40% (21%) | 44c (7c, +529%) | 1330 | List now |
-| Runed Copper Gauntlets | 113 Horde | - (28%) | 35s 0c (5s 63c, +522%) | 43 | List now |
+| Silver Skeleton Key | 113 Horde | 96% (37%) | 6s 54c (82c, +698%) | 324 | List now |
+| Basic Campfire Kit | 119 Alliance | 30% (18%) | 7s 30c (1s 4c, +602%) | 526 | List now |
+| Toughened Leather Gloves | 114 Horde | - (96%) | 4g 59s (69s 28c, +563%) | 108 | List now |
+| Longjaw Mud Snapper | 119 Alliance | 40% (21%) | 42c (7c, +500%) | 1315 | List now |
 | Rough Blasting Powder | 120 Horde | - (37%) | 1s 0c (17c, +488%) | 553 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Light Leather Quiver | 110 Alliance | - (100%) | 65c (2g 61s, -100%) | 28 | Hold; buy to craft |
+| Light Leather Quiver | 110 Alliance | - (100%) | 60c (2g 61s, -100%) | 28 | Hold; buy to craft |
 | Copper Rod | 110 Alliance | - (100%) | 99c (93s 75c, -99%) | 101 | Hold; buy to craft |
 | Handstitched Leather Boots | 114 Horde | - (100%) | 29c (24s 70c, -99%) | 29 | Hold; buy to craft |
-| Small Leather Ammo Pouch | 110 Alliance | - (100%) | 2s 40c (1g 85s, -99%) | 32 | Hold; buy to craft |
 | Practice Lock | 110 Alliance | - (100%) | 52c (37s 90c, -99%) | 120 | Hold; buy to craft |
-| Simple Kilt | 110 Alliance | - (100%) | 2s 2c (95s 75c, -98%) | 76 | Hold; buy to craft |
-| Copper Chain Pants | 124 Horde | - (86%) | 3s 54c (1g 57s, -98%) | 37 | Hold; buy to craft |
+| Small Leather Ammo Pouch | 110 Alliance | - (100%) | 2s 59c (1g 85s, -99%) | 32 | Hold; buy to craft |
+| Simple Kilt | 110 Alliance | - (100%) | 1s 98c (95s 75c, -98%) | 76 | Hold; buy to craft |
+| Copper Chain Pants | 124 Horde | - (85%) | 3s 52c (1g 57s, -98%) | 37 | Hold; buy to craft |
 | Lesser Magic Wand | 110 Alliance | - (100%) | 1s 49c (55s 86c, -97%) | 210 | Hold; buy to craft |
-| Mote of Magic | 111 Alliance | 85% (71%) | 12c (3s 98c, -97%) | 8721 | Hold; buy to craft |
+| Mote of Magic | 111 Alliance | 83% (71%) | 11c (4s 0c, -97%) | 8689 | Hold; buy to craft |
 | Copper Chain Belt | 110 Alliance | - (100%) | 1s 91c (59s 19c, -97%) | 132 | Hold; buy to craft |
-| Handstitched Leather Vest | 114 Horde | - (100%) | 2s 13c (65s 66c, -97%) | 156 | Hold; buy to craft |
+| Handstitched Leather Vest | 114 Horde | - (100%) | 2s 24c (66s 13c, -97%) | 155 | Hold; buy to craft |
 | Embossed Leather Gloves | 119 Alliance | - (85%) | 1s 90c (49s 80c, -96%) | 148 | Hold; buy to craft |
 | Carrion Surprise | 110 Alliance | - (76%) | 4s 88c (1g 27s, -96%) | 86 | Hold; buy to craft |
-| Bronze Shortsword | 113 Horde | - (100%) | 12s 92c (3g 24s, -96%) | 33 | Hold; buy to craft |
-| Rough Copper Vest | 111 Alliance | - (43%) | 1s 76c (41s 38c, -96%) | 62 | Hold; buy to craft |
+| Bronze Shortsword | 113 Horde | - (100%) | 12s 92c (3g 32s, -96%) | 31 | Hold; buy to craft |
+| Heavy Linen Gloves | 110 Alliance | - (100%) | 3s 85c (93s 2c, -96%) | 101 | Hold; buy to craft |
 
 <!-- /markets -->
 
