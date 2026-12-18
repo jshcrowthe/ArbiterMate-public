@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1797590040). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1797593640). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| SAF-T Dynamite | 110 Alliance | 83% (37%) | 4s 60c (5s 9c, -10%) | 761 | Hold; buy to craft |
-| Lesser Invisibility Potion | 114 Horde | 77% (30%) | 11s 0c (6s 26c, +76%) | 484 | List now |
-| Iron Buckle | 113 Horde | 73% (31%) | 2s 87c (2s 42c, +19%) | 893 | List now |
-| Coarse Weightstone | 113 Horde | 70% (26%) | 1s 90c (1s 52c, +25%) | 924 | List now |
-| Bristle Whisker Catfish | 114 Horde | 63% (27%) | 18c (6c, +200%) | 4174 | List now |
-| Minor Mana Potion | 124 Horde | 59% (28%) | 48c (26c, +85%) | 311 | List now |
+| Mithril Spurs | 111 Alliance | 92% (40%) | 3s 22c (2s 79c, +15%) | 462 | List now |
+| Fire Oil | 110 Alliance | 86% (33%) | 1s 28c (61c, +110%) | 6169 | List now |
+| SAF-T Dynamite | 110 Alliance | 83% (37%) | 4s 10c (5s 10c, -20%) | 757 | Hold; buy to craft |
+| Lesser Invisibility Potion | 114 Horde | 80% (30%) | 10s 89c (6s 26c, +74%) | 484 | List now |
+| Light Armor Kit | 110 Alliance | 79% (26%) | 14c (15c, -7%) | 1012 | Hold; buy to craft |
+| Iron Buckle | 113 Horde | 71% (31%) | 2s 87c (2s 42c, +19%) | 891 | List now |
+| Coarse Weightstone | 113 Horde | 68% (26%) | 1s 96c (1s 42c, +38%) | 860 | List now |
+| Minor Mageblood Elixir | 124 Horde | 64% (28%) | 4s 96c (7s 78c, -36%) | 185 | Hold; buy to craft |
+| Bristle Whisker Catfish | 114 Horde | 61% (27%) | 9c (7c, +29%) | 4198 | List now |
+| Minor Mana Potion | 124 Horde | 61% (28%) | 46c (26c, +77%) | 311 | List now |
 | Nightfin Soup | 119 Alliance | 58% (26%) | 43s 99c (2s 81c, +1465%) | 372 | List now |
-| Bristle Whisker Catfish | 116 Neutral | 56% (26%) | 98c (61c, +61%) | 761 | List now |
-| Minor Mageblood Elixir | 124 Horde | 55% (24%) | 7s 98c (7s 79c, +2%) | 185 | Watch |
-| Stonescale Oil | 119 Alliance | 54% (23%) | 3s 27c (1s 93c, +69%) | 1922 | List now |
-| Mana Potion | 113 Horde | 53% (25%) | 2s 0c (2s 33c, -14%) | 1966 | Hold; buy to craft |
-| Iron Buckle | 110 Alliance | 51% (21%) | 1s 70c (2s 4c, -17%) | 819 | Hold; buy to craft |
-| Ez-Thro Dynamite II | 113 Horde | 50% (23%) | 17s 13c (17s 46c, -2%) | 785 | Watch |
-| Herb Baked Egg | 111 Alliance | 49% (21%) | 16c (20c, -20%) | 771 | Hold; buy to craft |
-| Healing Potion | 123 Alliance | 49% (23%) | 3s 84c (1s 48c, +159%) | 431 | List now |
+| Bristle Whisker Catfish | 116 Neutral | 58% (26%) | 98c (61c, +61%) | 762 | List now |
+| Stonescale Oil | 119 Alliance | 56% (23%) | 2s 61c (1s 93c, +35%) | 1922 | List now |
+| Mana Potion | 113 Horde | 52% (25%) | 1s 67c (2s 33c, -28%) | 1973 | Hold; buy to craft |
+| Ez-Thro Dynamite II | 113 Horde | 50% (24%) | 14s 54c (17s 45c, -17%) | 782 | Hold; buy to craft |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
 | Embossed Leather Cloak | 111 Alliance | - (100%) | 13g 65s (54s 72c, +2395%) | 94 | List now |
-| Mithril Spurs | 123 Alliance | 65% (47%) | 1g 27s (5s 60c, +2180%) | 132 | List now |
+| Sharpening Wheel | 117 Neutral | - (26%) | 75s 0c (3s 7c, +2343%) | 636 | List now |
+| Mithril Spurs | 123 Alliance | 65% (47%) | 1g 27s (5s 66c, +2155%) | 129 | List now |
+| Light Leather Pants | 111 Alliance | - (100%) | 4g 40s (23s 68c, +1760%) | 81 | List now |
+| Superior Poultice | 116 Neutral | - (19%) | 84s 0c (4s 59c, +1730%) | 47 | List now |
 | Crafted Light Shot | 117 Neutral | - (46%) | 88c (5c, +1660%) | 1677 | List now |
-| Goldthorn Tea | 116 Neutral | - (60%) | 2g 2s (12s 27c, +1546%) | 49 | List now |
-| Superior Poultice | 116 Neutral | - (19%) | 69s 99c (4s 31c, +1524%) | 47 | List now |
+| Roasted Boar Meat | 117 Neutral | - (35%) | 25s 0c (1s 45c, +1624%) | 178 | List now |
+| Goldthorn Tea | 116 Neutral | - (61%) | 2g 2s (12s 6c, +1575%) | 48 | List now |
 | Nightfin Soup | 119 Alliance | 58% (26%) | 43s 99c (2s 81c, +1465%) | 372 | List now |
-| Light Leather Pants | 111 Alliance | - (71%) | 3g 62s (23s 74c, +1429%) | 80 | List now |
-| Rough Boomstick | 114 Horde | - (100%) | 1g 97s (13s 39c, +1373%) | 52 | List now |
-| Fine Leather Cloak | 111 Alliance | - (72%) | 11g 13s (96s 32c, +1056%) | 31 | List now |
+| Rough Boomstick | 114 Horde | - (100%) | 1g 79s (13s 39c, +1241%) | 52 | List now |
 | Rough Dynamite | 117 Neutral | - (26%) | 50s 0c (4s 52c, +1006%) | 94 | List now |
 | Copper Tube | 116 Neutral | - (20%) | 50s 0c (4s 80c, +942%) | 82 | List now |
 | Healing Potion | 116 Neutral | - (16%) | 20s 22c (2s 3c, +896%) | 138 | List now |
-| Gem-studded Leather Belt | 110 Alliance | - (100%) | 113g 81s (12g 35s, +822%) | 28 | List now |
+| Fine Leather Cloak | 111 Alliance | - (100%) | 8g 72s (94s 18c, +826%) | 31 | List now |
 | Copper Chain Pants | 114 Horde | - (85%) | 80s 84c (8s 85c, +813%) | 194 | List now |
-| Embossed Leather Gloves | 111 Alliance | - (100%) | 30s 10c (3s 42c, +780%) | 605 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Brown Linen Pants | 111 Alliance | - (78%) | 1s 93c (2g 7s, -99%) | 70 | Hold; buy to craft |
-| Handstitched Leather Boots | 114 Horde | - (100%) | 35c (26s 8c, -99%) | 28 | Hold; buy to craft |
-| White Linen Robe | 114 Horde | - (100%) | 2s 3c (1g 47s, -99%) | 21 | Hold; buy to craft |
+| Brown Linen Pants | 111 Alliance | - (79%) | 1s 93c (2g 9s, -99%) | 69 | Hold; buy to craft |
+| White Linen Robe | 114 Horde | - (100%) | 2s 4c (1g 48s, -99%) | 21 | Hold; buy to craft |
 | Novice's Practice Wand | 110 Alliance | - (100%) | 1s 5c (74s 82c, -99%) | 59 | Hold; buy to craft |
-| Embossed Leather Gloves | 110 Alliance | - (100%) | 1s 51c (1g 1s, -99%) | 441 | Hold; buy to craft |
-| Brown Linen Robe | 111 Alliance | - (100%) | 2s 5c (1g 32s, -98%) | 65 | Hold; buy to craft |
+| Embossed Leather Gloves | 110 Alliance | 100% (100%) | 1s 44c (1g 0s, -99%) | 445 | Hold; buy to craft |
+| Handstitched Leather Boots | 114 Horde | - (100%) | 38c (26s 8c, -99%) | 28 | Hold; buy to craft |
+| Brown Linen Robe | 111 Alliance | - (100%) | 2s 6c (1g 32s, -98%) | 65 | Hold; buy to craft |
 | Practice Lock | 110 Alliance | - (100%) | 81c (50s 67c, -98%) | 131 | Hold; buy to craft |
-| Copper Rod | 110 Alliance | - (100%) | 1s 0c (54s 20c, -98%) | 80 | Hold; buy to craft |
+| Copper Rod | 110 Alliance | - (100%) | 1s 0c (52s 91c, -98%) | 82 | Hold; buy to craft |
 | Handstitched Leather Vest | 114 Horde | - (100%) | 1s 49c (70s 96c, -98%) | 144 | Hold; buy to craft |
-| Simple Kilt | 110 Alliance | - (100%) | 2s 22c (86s 95c, -97%) | 84 | Hold; buy to craft |
-| Carrion Surprise | 110 Alliance | - (80%) | 3s 99c (1g 36s, -97%) | 80 | Hold; buy to craft |
-| Light Leather Bracers | 119 Alliance | - (100%) | 3s 9c (99s 3c, -97%) | 26 | Hold; buy to craft |
-| Embossed Leather Gloves | 119 Alliance | - (85%) | 1s 72c (51s 83c, -97%) | 142 | Hold; buy to craft |
-| Lesser Magic Wand | 113 Horde | - (100%) | 1s 54c (43s 38c, -96%) | 128 | Hold; buy to craft |
-| Copper Chain Belt | 110 Alliance | - (100%) | 1s 63c (43s 51c, -96%) | 130 | Hold; buy to craft |
+| Simple Kilt | 110 Alliance | - (100%) | 2s 22c (90s 24c, -98%) | 81 | Hold; buy to craft |
+| Carrion Surprise | 110 Alliance | - (79%) | 3s 99c (1g 32s, -97%) | 83 | Hold; buy to craft |
+| Light Leather Bracers | 119 Alliance | - (100%) | 3s 12c (99s 3c, -97%) | 26 | Hold; buy to craft |
+| Embossed Leather Gloves | 119 Alliance | - (84%) | 1s 72c (51s 28c, -97%) | 144 | Hold; buy to craft |
+| Lesser Magic Wand | 113 Horde | - (100%) | 1s 50c (44s 14c, -97%) | 126 | Hold; buy to craft |
+| Lesser Magic Wand | 110 Alliance | - (100%) | 1s 87c (49s 32c, -96%) | 212 | Hold; buy to craft |
 
 <!-- /markets -->
 
