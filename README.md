@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1797640447). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1797644058). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Light Leather | 117 Neutral | 100% (42%) | 1s 32c (59c, +124%) | 2726 | List now |
-| Mithril Spurs | 111 Alliance | 97% (42%) | 13s 13c (2s 88c, +356%) | 419 | List now |
-| Rough Sharpening Stone | 113 Horde | 96% (40%) | 1s 18c (10c, +1080%) | 1321 | List now |
-| Superior Poultice | 114 Horde | 91% (38%) | 1s 53c (1s 69c, -9%) | 579 | Hold; buy to craft |
-| Simple Poultice | 114 Horde | 88% (29%) | 25s 27c (29c, +8614%) | 1444 | List now |
-| Silver Contact | 114 Horde | 79% (31%) | 5s 73c (28c, +1946%) | 3474 | List now |
-| Iron Grenade | 110 Alliance | 77% (33%) | 6s 53c (4s 49c, +45%) | 1899 | List now |
-| Rough Blasting Powder | 113 Horde | 77% (36%) | 19c (15c, +27%) | 4518 | List now |
-| First Aid Kit | 114 Horde | 72% (25%) | 1s 53c (83c, +84%) | 1334 | List now |
-| Fire Oil | 110 Alliance | 71% (33%) | 67c (63c, +6%) | 5652 | List now |
-| Mithril Spurs | 124 Horde | 70% (33%) | 42s 83c (5s 56c, +670%) | 119 | List now |
-| Heavy Leather | 116 Neutral | 61% (25%) | 6s 10c (3s 26c, +87%) | 6856 | List now |
-| First Aid Kit | 113 Horde | 60% (25%) | 4s 97c (1s 98c, +151%) | 1068 | List now |
-| Tender Wolf Steak | 113 Horde | 59% (23%) | 41s 66c (3s 86c, +979%) | 1974 | List now |
-| Stonescale Oil | 119 Alliance | 59% (23%) | 2s 22c (1s 91c, +16%) | 1775 | List now |
+| Light Leather | 117 Neutral | 100% (42%) | 1s 7c (59c, +81%) | 2750 | List now |
+| Mithril Spurs | 111 Alliance | 98% (42%) | 11s 97c (2s 88c, +316%) | 413 | List now |
+| Rough Sharpening Stone | 113 Horde | 96% (40%) | 1s 82c (10c, +1720%) | 1321 | List now |
+| Superior Poultice | 114 Horde | 89% (38%) | 2s 1c (1s 71c, +18%) | 575 | List now |
+| Simple Poultice | 114 Horde | 88% (29%) | 25s 27c (29c, +8614%) | 1436 | List now |
+| Silver Contact | 114 Horde | 82% (32%) | 2s 20c (28c, +686%) | 3424 | List now |
+| Rough Blasting Powder | 113 Horde | 80% (36%) | 19c (15c, +27%) | 4518 | List now |
+| Iron Grenade | 110 Alliance | 77% (33%) | 6s 60c (4s 48c, +47%) | 1896 | List now |
+| First Aid Kit | 114 Horde | 72% (25%) | 1s 49c (83c, +80%) | 1335 | List now |
+| Fire Oil | 110 Alliance | 69% (33%) | 72c (64c, +12%) | 5787 | List now |
+| Mithril Spurs | 124 Horde | 68% (33%) | 38s 74c (5s 64c, +587%) | 117 | List now |
+| Heavy Leather | 116 Neutral | 61% (25%) | 4s 54c (3s 27c, +39%) | 6575 | List now |
+| Tender Wolf Steak | 113 Horde | 59% (23%) | 21s 3c (3s 86c, +445%) | 1972 | List now |
+| First Aid Kit | 113 Horde | 58% (25%) | 4s 81c (1s 99c, +142%) | 1057 | List now |
+| Solid Blasting Powder | 116 Neutral | 56% (25%) | 11s 73c (8s 8c, +45%) | 518 | List now |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Simple Poultice | 114 Horde | 88% (29%) | 25s 27c (29c, +8614%) | 1444 | List now |
+| Simple Poultice | 114 Horde | 88% (29%) | 25s 27c (29c, +8614%) | 1436 | List now |
 | Brown Linen Pants | 113 Horde | - (100%) | 30g 57s (39s 14c, +7711%) | 49 | List now |
 | Soft-soled Linen Boots | 113 Horde | - (53%) | 17g 54s (43s 65c, +3920%) | 45 | List now |
-| Novice's Practice Wand | 111 Alliance | - (83%) | 21g 43s (58s 12c, +3588%) | 75 | List now |
-| Rough Weightstone | 113 Horde | 49% (23%) | 2s 50c (9c, +2678%) | 445 | List now |
 | White Linen Robe | 113 Horde | - (98%) | 15g 35s (71s 16c, +2058%) | 27 | List now |
-| Silver Contact | 114 Horde | 79% (31%) | 5s 73c (28c, +1946%) | 3474 | List now |
+| Rough Sharpening Stone | 113 Horde | 96% (40%) | 1s 82c (10c, +1720%) | 1321 | List now |
+| Novice's Practice Wand | 111 Alliance | - (97%) | 10g 0s (56s 40c, +1674%) | 77 | List now |
 | Draught of Detect Demon | 124 Horde | - (22%) | 2g 0s (11s 83c, +1595%) | 84 | List now |
+| Red Linen Bag | 110 Alliance | - (55%) | 1g 21s (7s 39c, +1538%) | 200 | List now |
 | Sharpening Wheel | 117 Neutral | - (27%) | 49s 98c (3s 11c, +1507%) | 509 | List now |
-| Rockscale Cod | 119 Alliance | - (17%) | 1s 0c (7c, +1329%) | 776 | List now |
-| Rough Sharpening Stone | 113 Horde | 96% (40%) | 1s 18c (10c, +1080%) | 1321 | List now |
-| Tender Wolf Steak | 113 Horde | 59% (23%) | 41s 66c (3s 86c, +979%) | 1974 | List now |
+| Rockscale Cod | 119 Alliance | - (17%) | 1s 0c (7c, +1329%) | 761 | List now |
+| Handstitched Leather Belt | 110 Alliance | - (41%) | 2g 20s (20s 71c, +967%) | 56 | List now |
 | Superior Poultice | 116 Neutral | - (16%) | 97s 99c (9s 31c, +953%) | 48 | List now |
 | Mithril Spurs | 123 Alliance | - (30%) | 65s 21c (6s 70c, +873%) | 127 | List now |
-| Light Leather Quiver | 114 Horde | - (16%) | 3s 0c (32c, +838%) | 28 | List now |
+| Woolen Cape | 110 Alliance | - (98%) | 1g 3s (10s 86c, +849%) | 397 | List now |
+| Silvered Bronze Boots | 110 Alliance | - (18%) | 1g 96s (22s 10c, +791%) | 131 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Practice Lock | 110 Alliance | - (100%) | 50c (54s 33c, -99%) | 122 | Hold; buy to craft |
+| Practice Lock | 110 Alliance | - (100%) | 50c (55s 34c, -99%) | 120 | Hold; buy to craft |
 | Brown Linen Pants | 111 Alliance | - (78%) | 1s 93c (1g 85s, -99%) | 78 | Hold; buy to craft |
-| Novice's Practice Wand | 110 Alliance | - (100%) | 92c (71s 40c, -99%) | 61 | Hold; buy to craft |
-| Handstitched Leather Boots | 114 Horde | - (100%) | 38c (27s 78c, -99%) | 26 | Hold; buy to craft |
-| White Linen Robe | 114 Horde | - (100%) | 2s 1c (1g 41s, -99%) | 22 | Hold; buy to craft |
+| Novice's Practice Wand | 110 Alliance | - (100%) | 75c (72s 6c, -99%) | 61 | Hold; buy to craft |
+| Handstitched Leather Boots | 114 Horde | - (100%) | 38c (28s 40c, -99%) | 25 | Hold; buy to craft |
+| White Linen Robe | 114 Horde | - (100%) | 1s 98c (1g 37s, -99%) | 22 | Hold; buy to craft |
 | Embossed Leather Gloves | 110 Alliance | 6% (100%) | 1s 72c (1g 5s, -98%) | 419 | Hold; buy to craft |
-| Copper Rod | 110 Alliance | - (100%) | 1s 1c (53s 55c, -98%) | 81 | Hold; buy to craft |
-| Simple Kilt | 110 Alliance | - (100%) | 2s 2c (92s 80c, -98%) | 79 | Hold; buy to craft |
-| Lesser Magic Wand | 110 Alliance | - (100%) | 1s 50c (66s 98c, -98%) | 199 | Hold; buy to craft |
+| Simple Kilt | 110 Alliance | - (100%) | 2s 3c (96s 57c, -98%) | 76 | Hold; buy to craft |
 | Heavy Linen Gloves | 110 Alliance | - (100%) | 3s 96c (1g 62s, -98%) | 112 | Hold; buy to craft |
+| Handstitched Leather Vest | 114 Horde | - (88%) | 1s 33c (54s 2c, -98%) | 123 | Hold; buy to craft |
 | Embossed Leather Cloak | 111 Alliance | - (100%) | 1s 50c (60s 52c, -98%) | 85 | Hold; buy to craft |
-| Handstitched Leather Vest | 114 Horde | - (88%) | 1s 53c (52s 72c, -97%) | 127 | Hold; buy to craft |
-| Fine Leather Cloak | 111 Alliance | - (100%) | 2s 79c (87s 95c, -97%) | 34 | Hold; buy to craft |
-| Embossed Leather Gloves | 119 Alliance | - (85%) | 1s 61c (48s 10c, -97%) | 154 | Hold; buy to craft |
+| Light Leather Bracers | 119 Alliance | - (100%) | 2s 88c (95s 97c, -97%) | 27 | Hold; buy to craft |
+| Fine Leather Cloak | 111 Alliance | 100% (100%) | 2s 76c (85s 83c, -97%) | 34 | Hold; buy to craft |
+| Embossed Leather Gloves | 119 Alliance | - (84%) | 1s 68c (46s 60c, -96%) | 159 | Hold; buy to craft |
 | Bronze Shortsword | 113 Horde | - (100%) | 13s 99c (3g 86s, -96%) | 27 | Hold; buy to craft |
+| Lesser Magic Wand | 113 Horde | - (100%) | 1s 45c (39s 35c, -96%) | 141 | Hold; buy to craft |
 
 <!-- /markets -->
 
