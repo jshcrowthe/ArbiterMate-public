@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798090434). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798094048). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Spotted Yellowtail | 119 Alliance | 89% (34%) | 40c (59c, -32%) | 2560 | Hold; buy to craft |
-| Bolt of Silk Cloth | 117 Neutral | 78% (31%) | 8s 24c (8s 41c, -2%) | 565 | Watch |
-| Elixir of Minor Force | 119 Alliance | 71% (32%) | 49c (65c, -25%) | 421 | Hold; buy to craft |
-| Magic Resistance Potion | 111 Alliance | 71% (29%) | 12s 57c (12s 54c, +0%) | 790 | Watch |
-| Mithril Casing | 110 Alliance | 67% (30%) | 24s 81c (20s 63c, +20%) | 681 | List now |
-| Light Leather | 119 Alliance | 66% (32%) | 34c (42c, -19%) | 5354 | Hold; buy to craft |
-| Goldthorn Tea | 113 Horde | 66% (28%) | 2s 39c (2s 26c, +6%) | 2527 | List now |
-| Standard Scope | 111 Alliance | 65% (26%) | 9s 30c (6s 18c, +50%) | 168 | List now |
-| Root Tea | 110 Alliance | 63% (23%) | 4s 59c (5s 23c, -12%) | 496 | Hold; buy to craft |
-| Charred Wolf Meat | 113 Horde | 62% (22%) | 39c (6c, +550%) | 483 | List now |
-| Solid Sharpening Stone | 117 Neutral | 60% (29%) | 9s 90c (4s 1c, +147%) | 506 | List now |
-| Elixir of Greater Defense | 114 Horde | 60% (25%) | 11s 59c (9s 62c, +20%) | 1173 | List now |
-| Hi-Explosive Bomb | 110 Alliance | 58% (23%) | 11s 49c (10s 15c, +13%) | 954 | List now |
-| Rugged Leather | 117 Neutral | 54% (20%) | 12s 5c (11s 69c, +3%) | 3314 | Watch |
-| Unstable Trigger | 116 Neutral | 54% (21%) | 41s 35c (41s 78c, -1%) | 204 | Watch |
+| Spotted Yellowtail | 119 Alliance | 93% (34%) | 56c (59c, -5%) | 2558 | Hold; buy to craft |
+| Elixir of Giant Growth | 113 Horde | 78% (31%) | 10s 58c (10s 89c, -3%) | 656 | Watch |
+| Bolt of Silk Cloth | 117 Neutral | 78% (31%) | 7s 83c (8s 40c, -7%) | 541 | Hold; buy to craft |
+| Standard Scope | 111 Alliance | 76% (30%) | 12s 68c (6s 29c, +102%) | 167 | List now |
+| Elixir of Minor Force | 119 Alliance | 74% (32%) | 49c (64c, -23%) | 417 | Hold; buy to craft |
+| Mithril Casing | 110 Alliance | 69% (30%) | 23s 87c (20s 67c, +15%) | 695 | List now |
+| Brilliant Smallfish | 119 Alliance | 69% (34%) | 41c (13c, +215%) | 511 | List now |
+| Magic Resistance Potion | 111 Alliance | 68% (28%) | 14s 81c (12s 54c, +18%) | 790 | List now |
+| Goldthorn Tea | 113 Horde | 68% (28%) | 2s 39c (2s 26c, +6%) | 2527 | List now |
+| Light Leather | 119 Alliance | 67% (32%) | 35c (42c, -17%) | 5341 | Hold; buy to craft |
+| Repair Bot | 110 Alliance | 63% (21%) | 50s 48c (30s 8c, +68%) | 263 | List now |
+| Root Tea | 110 Alliance | 63% (23%) | 4s 64c (5s 21c, -11%) | 496 | Hold; buy to craft |
+| Charred Wolf Meat | 113 Horde | 62% (22%) | 39c (6c, +550%) | 471 | List now |
+| Elixir of Greater Defense | 114 Horde | 62% (25%) | 15s 48c (9s 64c, +61%) | 1179 | List now |
+| Cured Light Hide | 116 Neutral | 61% (25%) | 8s 50c (5s 86c, +45%) | 174 | List now |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
 | Rough Weightstone | 120 Horde | - (23%) | 2s 80c (6c, +4567%) | 139 | List now |
-| Swim Speed Potion | 111 Alliance | 51% (25%) | 10s 99c (85c, +1193%) | 651 | List now |
-| Brown Linen Pants | 114 Horde | - (50%) | 36s 68c (3s 14c, +1068%) | 88 | List now |
-| Wild Leather Cloak | 114 Horde | - (51%) | 13g 0s (1g 24s, +940%) | 33 | List now |
-| Light Leather Pants | 110 Alliance | - (75%) | 2g 56s (26s 6c, +883%) | 47 | List now |
+| Handstitched Leather Belt | 110 Alliance | - (100%) | 4g 38s (37s 65c, +1065%) | 56 | List now |
+| Brown Linen Pants | 114 Horde | - (50%) | 34s 0c (3s 16c, +976%) | 88 | List now |
+| Swim Speed Potion | 111 Alliance | 51% (25%) | 7s 12c (85c, +738%) | 651 | List now |
 | Boiled Clams | 119 Alliance | - (11%) | 1s 97c (24c, +721%) | 116 | List now |
+| Light Leather Pants | 110 Alliance | 100% (74%) | 2g 3s (25s 42c, +700%) | 48 | List now |
+| First Aid Kit | 110 Alliance | 30% (15%) | 9s 66c (1s 21c, +698%) | 1537 | List now |
 | Greater Magic Wand | 110 Alliance | - (100%) | 3g 44s (43s 55c, +691%) | 148 | List now |
-| Handstitched Leather Belt | 110 Alliance | - (100%) | 2g 65s (37s 90c, +600%) | 55 | List now |
-| Briny Seafood Stew | 110 Alliance | 51% (23%) | 78s 46c (11s 50c, +582%) | 1947 | List now |
-| Charred Wolf Meat | 113 Horde | 62% (22%) | 39c (6c, +550%) | 483 | List now |
-| Coarse Grinding Stone | 123 Alliance | 20% (22%) | 31s 50c (4s 88c, +545%) | 413 | List now |
-| Red Firework | 114 Horde | - (18%) | 2s 44c (39c, +526%) | 161 | List now |
-| Boiled Clams | 116 Neutral | - (21%) | 9s 51c (1s 59c, +498%) | 63 | List now |
-| Silver Skeleton Key | 123 Alliance | - (28%) | 11s 99c (2s 5c, +485%) | 83 | List now |
-| Copper Rod | 110 Alliance | 67% (100%) | 2g 38s (41s 45c, +477%) | 77 | List now |
+| Briny Seafood Stew | 110 Alliance | 52% (23%) | 78s 46c (11s 50c, +582%) | 1947 | List now |
+| Charred Wolf Meat | 113 Horde | 62% (22%) | 39c (6c, +550%) | 471 | List now |
+| Boiled Clams | 116 Neutral | - (22%) | 9s 51c (1s 63c, +483%) | 60 | List now |
+| Copper Rod | 110 Alliance | - (100%) | 2g 38s (41s 45c, +477%) | 77 | List now |
+| Silver Skeleton Key | 123 Alliance | - (28%) | 11s 99c (2s 10c, +471%) | 84 | List now |
+| Stonescale Oil | 124 Horde | - (33%) | 14s 55c (2s 56c, +468%) | 2241 | List now |
+| Gold Power Core | 116 Neutral | - (33%) | 50s 99c (9s 24c, +452%) | 124 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
 | Novice's Practice Wand | 111 Alliance | - (98%) | 22c (72s 86c, -100%) | 59 | Hold; buy to craft |
-| Small Leather Ammo Pouch | 110 Alliance | - (83%) | 80c (1g 26s, -99%) | 26 | Hold; buy to craft |
+| Small Leather Ammo Pouch | 110 Alliance | - (83%) | 79c (1g 24s, -99%) | 27 | Hold; buy to craft |
 | Handstitched Leather Pants | 111 Alliance | - (77%) | 1s 54c (1g 98s, -99%) | 70 | Hold; buy to craft |
-| Novice's Practice Wand | 110 Alliance | - (95%) | 53c (63s 9c, -99%) | 69 | Hold; buy to craft |
-| Brown Linen Pants | 111 Alliance | - (84%) | 1s 99c (2g 24s, -99%) | 65 | Hold; buy to craft |
-| Rough Bronze Boots | 114 Horde | - (100%) | 3s 0c (1g 57s, -98%) | 44 | Hold; buy to craft |
+| Brown Linen Pants | 111 Alliance | - (84%) | 1s 98c (2g 27s, -99%) | 64 | Hold; buy to craft |
+| Novice's Practice Wand | 110 Alliance | - (96%) | 57c (63s 35c, -99%) | 69 | Hold; buy to craft |
+| Rough Bronze Boots | 114 Horde | - (100%) | 2s 96c (1g 55s, -98%) | 45 | Hold; buy to craft |
 | Linen Bag | 113 Horde | - (100%) | 1s 99c (92s 38c, -98%) | 79 | Hold; buy to craft |
-| Heavy Linen Gloves | 110 Alliance | - (100%) | 2s 78c (1g 5s, -97%) | 99 | Hold; buy to craft |
-| Embossed Leather Cloak | 111 Alliance | 1% (97%) | 1s 64c (49s 19c, -97%) | 90 | Hold; buy to craft |
-| Handstitched Leather Vest | 113 Horde | - (93%) | 3s 85c (95s 78c, -96%) | 81 | Hold; buy to craft |
-| Woolen Bag | 113 Horde | - (100%) | 3s 20c (75s 53c, -96%) | 52 | Hold; buy to craft |
-| Medium Armor Kit | 117 Neutral | - (66%) | 9s 95c (2g 11s, -95%) | 38 | Hold; buy to craft |
+| Embossed Leather Cloak | 114 Horde | - (100%) | 1s 42c (62s 15c, -98%) | 97 | Hold; buy to craft |
+| Heavy Linen Gloves | 110 Alliance | - (100%) | 2s 75c (1g 4s, -97%) | 100 | Hold; buy to craft |
+| Embossed Leather Cloak | 111 Alliance | 3% (96%) | 1s 69c (47s 32c, -96%) | 94 | Hold; buy to craft |
+| Simple Kilt | 110 Alliance | - (100%) | 2s 35c (52s 99c, -96%) | 84 | Hold; buy to craft |
+| Medium Armor Kit | 117 Neutral | - (67%) | 9s 95c (2g 19s, -95%) | 37 | Hold; buy to craft |
+| Woolen Bag | 113 Horde | - (100%) | 3s 30c (71s 21c, -95%) | 55 | Hold; buy to craft |
 | Rough Sharpening Stone | 117 Neutral | - (41%) | 12c (2s 37c, -95%) | 67 | Hold; buy to craft |
-| Gem-studded Leather Belt | 110 Alliance | - (100%) | 84s 0c (15g 47s, -95%) | 29 | Hold; buy to craft |
-| Handstitched Leather Pants | 114 Horde | - (65%) | 1s 77c (30s 36c, -94%) | 69 | Hold; buy to craft |
+| Gem-studded Leather Belt | 110 Alliance | - (100%) | 83s 0c (15g 32s, -95%) | 29 | Hold; buy to craft |
 
 <!-- /markets -->
 
