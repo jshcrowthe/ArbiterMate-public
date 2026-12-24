@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798115688). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798119253). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Standard Scope | 111 Alliance | 85% (31%) | 41s 19c (6s 46c, +538%) | 163 | List now |
-| Elixir of Giant Growth | 113 Horde | 81% (31%) | 20s 48c (10s 78c, +90%) | 639 | List now |
-| Bolt of Silk Cloth | 117 Neutral | 78% (32%) | 8s 0c (8s 40c, -5%) | 525 | Watch |
-| Rockscale Cod | 114 Horde | 77% (35%) | 9c (13c, -31%) | 3185 | Hold; buy to craft |
-| Mithril Casing | 110 Alliance | 73% (30%) | 22s 95c (20s 71c, +11%) | 708 | List now |
-| Brilliant Smallfish | 119 Alliance | 72% (34%) | 19c (13c, +46%) | 529 | List now |
-| Silver Bar | 120 Horde | 71% (27%) | 7s 4c (6s 3c, +17%) | 567 | List now |
-| Magic Resistance Potion | 111 Alliance | 68% (28%) | 11s 63c (12s 25c, -5%) | 755 | Hold; buy to craft |
-| Rough Blasting Powder | 110 Alliance | 68% (27%) | 22c (18c, +22%) | 3703 | List now |
-| Light Leather | 119 Alliance | 67% (32%) | 39c (42c, -7%) | 5336 | Hold; buy to craft |
-| Repair Bot | 113 Horde | 64% (24%) | 99s 63c (28s 68c, +247%) | 1320 | List now |
-| Charred Wolf Meat | 113 Horde | 63% (23%) | 23c (7c, +229%) | 454 | List now |
-| Silver Skeleton Key | 114 Horde | 62% (25%) | 73c (60c, +22%) | 383 | List now |
-| Elixir of Greater Defense | 114 Horde | 62% (25%) | 12s 51c (9s 57c, +31%) | 1176 | List now |
-| Cured Light Hide | 116 Neutral | 59% (25%) | 9s 51c (6s 35c, +50%) | 199 | List now |
+| Standard Scope | 111 Alliance | 87% (31%) | 36s 80c (6s 46c, +470%) | 163 | List now |
+| Rockscale Cod | 114 Horde | 80% (35%) | 9c (13c, -31%) | 3185 | Hold; buy to craft |
+| Elixir of Giant Growth | 113 Horde | 79% (31%) | 19s 55c (10s 76c, +82%) | 636 | List now |
+| Silver Bar | 120 Horde | 76% (27%) | 50s 58c (6s 3c, +739%) | 565 | List now |
+| Mithril Casing | 110 Alliance | 73% (30%) | 22s 71c (20s 73c, +10%) | 717 | List now |
+| Magic Resistance Potion | 111 Alliance | 71% (28%) | 11s 62c (12s 25c, -5%) | 755 | Hold; buy to craft |
+| Brilliant Smallfish | 119 Alliance | 69% (34%) | 20c (13c, +54%) | 538 | List now |
+| Rough Blasting Powder | 110 Alliance | 68% (28%) | 24c (18c, +33%) | 3679 | List now |
+| Light Leather | 119 Alliance | 67% (32%) | 39c (42c, -7%) | 5351 | Hold; buy to craft |
+| Silver Skeleton Key | 114 Horde | 65% (25%) | 73c (60c, +22%) | 380 | List now |
+| Light Leather | 120 Horde | 65% (32%) | 75c (35c, +114%) | 5569 | List now |
+| Charred Wolf Meat | 113 Horde | 63% (23%) | 22c (7c, +214%) | 458 | List now |
+| Repair Bot | 113 Horde | 62% (24%) | 98s 0c (28s 69c, +242%) | 1319 | List now |
+| Elixir of Greater Defense | 114 Horde | 62% (25%) | 12s 32c (9s 57c, +29%) | 1176 | List now |
+| Wildvine Potion | 123 Alliance | 62% (31%) | 27s 82c (15s 65c, +78%) | 54 | List now |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
 | Flying Tiger Goggles | 110 Alliance | - (87%) | 26g 94s (65s 3c, +4044%) | 85 | List now |
-| Embossed Leather Gloves | 114 Horde | - (100%) | 1g 23s (8s 27c, +1390%) | 638 | List now |
-| Light Leather Bracers | 114 Horde | - (100%) | 4g 78s (38s 80c, +1132%) | 79 | List now |
+| Embossed Leather Gloves | 114 Horde | - (100%) | 1g 26s (8s 28c, +1432%) | 637 | List now |
+| Light Leather Bracers | 114 Horde | - (100%) | 5g 90s (39s 63c, +1389%) | 77 | List now |
+| Copper Shortsword | 110 Alliance | - (100%) | 18g 50s (1g 28s, +1338%) | 25 | List now |
+| Spidersilk Boots | 111 Alliance | - (47%) | 16g 55s (1g 44s, +1045%) | 40 | List now |
 | Handstitched Leather Bracers | 114 Horde | - (13%) | 6s 80c (61c, +1015%) | 30 | List now |
+| Filet of Redgill | 114 Horde | 57% (31%) | 1s 40c (13c, +977%) | 3533 | List now |
+| Woolen Cape | 114 Horde | - (40%) | 60s 82c (6s 35c, +858%) | 413 | List now |
 | Copper Bracers | 110 Alliance | - (32%) | 8s 50c (90c, +844%) | 35 | List now |
 | Radiant Leggings | 110 Alliance | - (13%) | 40g 0s (4g 46s, +795%) | 21 | List now |
+| Mana Well | 111 Alliance | 48% (19%) | 4s 68c (53c, +783%) | 1270 | List now |
+| Silver Bar | 120 Horde | 76% (27%) | 50s 58c (6s 3c, +739%) | 565 | List now |
 | Charred Wolf Meat | 120 Horde | - (15%) | 1s 0c (14c, +614%) | 85 | List now |
-| Spidersilk Boots | 111 Alliance | - (47%) | 10g 1s (1g 44s, +594%) | 41 | List now |
-| Standard Scope | 111 Alliance | 85% (31%) | 41s 19c (6s 46c, +538%) | 163 | List now |
-| Mithril Gyro-Shot | 120 Horde | - (11%) | 98c (16c, +512%) | 7815 | List now |
-| Mechanical Squirrel Box | 113 Horde | - (15%) | 1g 0s (16s 79c, +496%) | 20 | List now |
-| Rough Blasting Powder | 120 Horde | - (55%) | 1s 25c (23c, +443%) | 603 | List now |
-| Silver Skeleton Key | 123 Alliance | - (28%) | 11s 97c (2s 24c, +434%) | 80 | List now |
-| Raptor Rouladen | 113 Horde | - (20%) | 38s 56c (7s 64c, +405%) | 365 | List now |
-| Fishing Rack | 124 Horde | - (9%) | 64s 77c (13s 7c, +396%) | 157 | List now |
+| Dark Leather Tunic | 114 Horde | - (75%) | 2g 62s (37s 37c, +603%) | 65 | List now |
+| Mithril Gyro-Shot | 116 Neutral | - (20%) | 99c (16c, +519%) | 24647 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Novice's Practice Wand | 111 Alliance | - (96%) | 27c (69s 35c, -100%) | 62 | Hold; buy to craft |
-| Small Leather Ammo Pouch | 110 Alliance | - (80%) | 77c (1g 17s, -99%) | 28 | Hold; buy to craft |
-| Novice's Practice Wand | 110 Alliance | - (95%) | 53c (61s 57c, -99%) | 71 | Hold; buy to craft |
+| Novice's Practice Wand | 111 Alliance | - (96%) | 27c (68s 72c, -100%) | 63 | Hold; buy to craft |
+| Small Leather Ammo Pouch | 110 Alliance | - (80%) | 71c (1g 14s, -99%) | 29 | Hold; buy to craft |
+| Novice's Practice Wand | 110 Alliance | - (58%) | 53c (62s 31c, -99%) | 70 | Hold; buy to craft |
 | Handstitched Leather Pants | 111 Alliance | - (76%) | 1s 68c (1g 93s, -99%) | 71 | Hold; buy to craft |
 | Brown Linen Pants | 111 Alliance | - (74%) | 1s 98c (2g 18s, -99%) | 67 | Hold; buy to craft |
 | Linen Bag | 113 Horde | - (100%) | 1s 97c (92s 22c, -98%) | 79 | Hold; buy to craft |
-| Medium Armor Kit | 117 Neutral | - (67%) | 5s 0c (2g 17s, -98%) | 37 | Hold; buy to craft |
-| Embossed Leather Cloak | 114 Horde | - (100%) | 1s 41c (59s 65c, -98%) | 101 | Hold; buy to craft |
-| Heavy Linen Gloves | 110 Alliance | 2% (100%) | 2s 59c (1g 4s, -98%) | 100 | Hold; buy to craft |
-| Copper Rod | 110 Alliance | - (100%) | 1s 10c (41s 73c, -97%) | 76 | Hold; buy to craft |
-| Rough Bronze Boots | 114 Horde | - (100%) | 4s 17c (1g 53s, -97%) | 45 | Hold; buy to craft |
-| Handstitched Leather Vest | 113 Horde | - (95%) | 3s 19c (1g 2s, -97%) | 75 | Hold; buy to craft |
-| Lesser Magic Wand | 110 Alliance | - (100%) | 1s 72c (46s 44c, -96%) | 214 | Hold; buy to craft |
-| Embossed Leather Cloak | 111 Alliance | - (96%) | 1s 95c (48s 2c, -96%) | 93 | Hold; buy to craft |
+| Medium Armor Kit | 117 Neutral | - (66%) | 5s 0c (2g 13s, -98%) | 38 | Hold; buy to craft |
+| Embossed Leather Cloak | 114 Horde | - (100%) | 1s 43c (59s 24c, -98%) | 101 | Hold; buy to craft |
+| Heavy Linen Gloves | 110 Alliance | 2% (100%) | 2s 55c (1g 4s, -98%) | 100 | Hold; buy to craft |
+| Copper Rod | 110 Alliance | - (100%) | 1s 8c (41s 42c, -97%) | 77 | Hold; buy to craft |
+| Rough Bronze Boots | 114 Horde | - (100%) | 4s 10c (1g 50s, -97%) | 46 | Hold; buy to craft |
+| Handstitched Leather Vest | 113 Horde | - (95%) | 3s 18c (1g 3s, -97%) | 74 | Hold; buy to craft |
+| Lesser Magic Wand | 110 Alliance | - (100%) | 1s 74c (47s 8c, -96%) | 211 | Hold; buy to craft |
 | Linen Cloak | 110 Alliance | - (100%) | 22c (4s 95c, -96%) | 22 | Hold; buy to craft |
+| Woolen Bag | 113 Horde | - (100%) | 3s 22c (68s 66c, -95%) | 57 | Hold; buy to craft |
 
 <!-- /markets -->
 
