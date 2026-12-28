@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798486460). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798490054). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Longjaw Mud Snapper | 119 Alliance | 86% (38%) | 39c (10c, +290%) | 1252 | List now |
-| Cured Light Hide | 117 Neutral | 81% (39%) | 12s 98c (4s 42c, +194%) | 273 | List now |
-| SAF-T Dynamite | 110 Alliance | 80% (31%) | 2s 83c (2s 69c, +5%) | 1128 | List now |
-| Minor Wizard Oil | 113 Horde | 79% (37%) | 50s 3c (9s 47c, +428%) | 194 | List now |
-| First Aid Kit | 119 Alliance | 74% (32%) | 3s 62c (1s 21c, +199%) | 152 | List now |
-| Healing Potion | 123 Alliance | 67% (27%) | 1s 58c (1s 34c, +18%) | 404 | List now |
-| Elixir of Giant Growth | 123 Alliance | 67% (30%) | 83s 67c (23s 8c, +263%) | 188 | List now |
-| Bolt of Silk Cloth | 111 Alliance | 66% (27%) | 10s 69c (8s 86c, +21%) | 4147 | List now |
-| Copper Tube | 110 Alliance | 56% (25%) | 3s 50c (2s 52c, +39%) | 1428 | List now |
-| Elixir of Defense | 117 Neutral | 56% (19%) | 5s 89c (6s 11c, -4%) | 291 | Watch |
-| Draught of Detect Demon | 114 Horde | 54% (22%) | 6s 60c (6s 28c, +5%) | 308 | List now |
-| Rough Grinding Stone | 111 Alliance | 54% (26%) | 5c (6c, -17%) | 2620 | Hold; buy to craft |
+| Longjaw Mud Snapper | 119 Alliance | 83% (38%) | 41c (11c, +273%) | 1263 | List now |
+| SAF-T Dynamite | 110 Alliance | 83% (31%) | 2s 48c (2s 69c, -8%) | 1121 | Hold; buy to craft |
+| Cured Light Hide | 117 Neutral | 81% (39%) | 12s 46c (4s 43c, +181%) | 271 | List now |
+| First Aid Kit | 119 Alliance | 75% (31%) | 3s 56c (1s 22c, +192%) | 151 | List now |
+| Elixir of Giant Growth | 123 Alliance | 67% (30%) | 1g 15s (23s 8c, +401%) | 188 | List now |
+| Bolt of Silk Cloth | 111 Alliance | 66% (27%) | 8s 85c (8s 86c, -0%) | 4144 | Watch |
+| Healing Potion | 123 Alliance | 65% (27%) | 1s 71c (1s 35c, +27%) | 408 | List now |
+| Fire Oil | 120 Horde | 62% (27%) | 3s 51c (62c, +466%) | 1124 | List now |
+| Elixir of Defense | 117 Neutral | 56% (19%) | 9s 17c (6s 21c, +48%) | 293 | List now |
+| Draught of Detect Demon | 114 Horde | 56% (22%) | 6s 60c (6s 29c, +5%) | 302 | Watch |
+| Rough Grinding Stone | 111 Alliance | 55% (26%) | 5c (6c, -17%) | 2614 | Hold; buy to craft |
+| Copper Tube | 110 Alliance | 54% (25%) | 3s 50c (2s 52c, +39%) | 1428 | List now |
 | Magic Resistance Potion | 114 Horde | 54% (23%) | 14s 83c (13s 41c, +11%) | 913 | List now |
-| Fire Oil | 120 Horde | 53% (25%) | 3s 51c (62c, +466%) | 1123 | List now |
-| Barbecued Buzzard Wing | 114 Horde | 52% (22%) | 6s 85c (4s 32c, +59%) | 1795 | List now |
+| Barbecued Buzzard Wing | 114 Horde | 53% (22%) | 6s 2c (4s 32c, +39%) | 1793 | List now |
+| Gold Power Core | 114 Horde | 51% (21%) | 3s 42c (3s 92c, -13%) | 954 | Hold; buy to craft |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Nightfin Soup | 116 Neutral | - (40%) | 93s 33c (5s 59c, +1570%) | 424 | List now |
+| Nightfin Soup | 116 Neutral | - (40%) | 92s 48c (5s 59c, +1554%) | 424 | List now |
 | Red Linen Bag | 113 Horde | - (86%) | 3g 2s (20s 97c, +1345%) | 120 | List now |
-| Woolen Bag | 113 Horde | - (100%) | 6g 3s (50s 2c, +1106%) | 46 | List now |
 | Embossed Leather Cloak | 113 Horde | - (100%) | 1g 63s (14s 40c, +1033%) | 45 | List now |
 | Heavy Leather | 121 Neutral | - (12%) | 32s 0c (2s 98c, +974%) | 464 | List now |
-| Elixir of Minor Strength | 116 Neutral | - (32%) | 38s 89c (5s 55c, +601%) | 57 | List now |
-| Practice Lock | 114 Horde | - (34%) | 9s 65c (1s 54c, +527%) | 102 | List now |
-| Sulfuric Acid | 123 Alliance | 25% (13%) | 82s 53c (13s 40c, +516%) | 482 | List now |
+| Woolen Bag | 113 Horde | - (100%) | 4g 57s (48s 89c, +836%) | 47 | List now |
+| Sulfuric Acid | 123 Alliance | 25% (13%) | 84s 91c (13s 52c, +528%) | 475 | List now |
 | Great Rage Potion | 116 Neutral | - (14%) | 39s 89c (6s 73c, +493%) | 54 | List now |
 | Golden Scale Bracers | 113 Horde | - (100%) | 1g 78s (31s 41c, +468%) | 150 | List now |
-| Fire Oil | 120 Horde | 53% (25%) | 3s 51c (62c, +466%) | 1123 | List now |
-| Green Iron Bracers | 113 Horde | - (63%) | 1g 19s (21s 30c, +462%) | 342 | List now |
+| Fire Oil | 120 Horde | 62% (27%) | 3s 51c (62c, +466%) | 1124 | List now |
 | Green Lens | 110 Alliance | - (61%) | 23g 93s (4g 38s, +446%) | 29 | List now |
 | Mithril Spurs | 120 Horde | - (44%) | 50s 0c (9s 27c, +439%) | 90 | List now |
-| Minor Wizard Oil | 113 Horde | 79% (37%) | 50s 3c (9s 47c, +428%) | 194 | List now |
+| Swim Speed Potion | 124 Horde | - (11%) | 30s 0c (5s 71c, +425%) | 148 | List now |
+| Big Bronze Bomb | 117 Neutral | - (12%) | 55s 45c (10s 56c, +425%) | 106 | List now |
+| Elixir of Giant Growth | 123 Alliance | 67% (30%) | 1g 15s (23s 8c, +401%) | 188 | List now |
+| Enchanted Lute | 117 Neutral | - (57%) | 36s 29c (7s 60c, +378%) | 132 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
+| Linen Cloak | 110 Alliance | - (100%) | 1s 50c (2g 41s, -99%) | 30 | Hold; buy to craft |
 | Copper Chain Belt | 111 Alliance | - (87%) | 1s 55c (2g 39s, -99%) | 189 | Hold; buy to craft |
-| Linen Cloak | 110 Alliance | - (100%) | 1s 60c (2g 41s, -99%) | 30 | Hold; buy to craft |
-| Rough Boomstick | 110 Alliance | - (100%) | 2s 98c (1g 91s, -98%) | 39 | Hold; buy to craft |
-| Copper Rod | 110 Alliance | - (100%) | 89c (45s 14c, -98%) | 85 | Hold; buy to craft |
+| Rough Boomstick | 110 Alliance | - (100%) | 2s 98c (1g 94s, -98%) | 38 | Hold; buy to craft |
+| Copper Rod | 110 Alliance | - (100%) | 90c (45s 14c, -98%) | 85 | Hold; buy to craft |
 | Copper Chain Pants | 119 Alliance | - (100%) | 1s 85c (92s 36c, -98%) | 32 | Hold; buy to craft |
-| Rough Bronze Boots | 114 Horde | - (100%) | 5s 0c (1g 96s, -97%) | 35 | Hold; buy to craft |
+| Rough Bronze Boots | 114 Horde | - (100%) | 5s 0c (1g 97s, -97%) | 35 | Hold; buy to craft |
 | Handstitched Leather Vest | 113 Horde | - (100%) | 2s 70c (1g 5s, -97%) | 72 | Hold; buy to craft |
 | Light Leather Quiver | 110 Alliance | - (78%) | 89c (34s 84c, -97%) | 28 | Hold; buy to craft |
 | Simple Kilt | 110 Alliance | - (100%) | 2s 63c (99s 89c, -97%) | 102 | Hold; buy to craft |
 | Embossed Leather Cloak | 114 Horde | - (100%) | 1s 50c (54s 16c, -97%) | 111 | Hold; buy to craft |
 | Copper Chain Pants | 124 Horde | - (48%) | 2s 1c (69s 61c, -97%) | 21 | Hold; buy to craft |
-| Flying Tiger Goggles | 113 Horde | - (100%) | 4s 48c (1g 45s, -97%) | 102 | Hold; buy to craft |
-| Rough Bronze Cuirass | 113 Horde | - (100%) | 8s 0c (2g 40s, -97%) | 67 | Hold; buy to craft |
-| Greater Magic Wand | 110 Alliance | - (100%) | 2s 43c (61s 66c, -96%) | 140 | Hold; buy to craft |
+| Flying Tiger Goggles | 113 Horde | - (100%) | 4s 48c (1g 50s, -97%) | 99 | Hold; buy to craft |
+| Greater Magic Wand | 110 Alliance | - (100%) | 2s 33c (60s 47c, -96%) | 143 | Hold; buy to craft |
 | Mote of Magic | 117 Neutral | - (80%) | 4c (99c, -96%) | 164 | Hold; buy to craft |
+| Flying Tiger Goggles | 110 Alliance | - (100%) | 4s 66c (97s 14c, -95%) | 78 | Hold; buy to craft |
 
 <!-- /markets -->
 
