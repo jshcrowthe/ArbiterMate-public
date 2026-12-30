@@ -5,67 +5,67 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798662847). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798666433). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Hi-Explosive Bomb | 120 Horde | 86% (37%) | 78s 31c (43s 80c, +79%) | 274 | List now |
-| Elixir of Minor Defense | 124 Horde | 80% (39%) | 84c (8c, +950%) | 455 | List now |
-| Bronze Bar | 117 Neutral | 79% (28%) | 3s 11c (3s 10c, +0%) | 1259 | Watch |
-| Bolt of Runecloth | 116 Neutral | 75% (29%) | 40s 26c (30s 74c, +31%) | 482 | List now |
-| Elixir of Minor Strength | 123 Alliance | 66% (28%) | 6s 85c (2s 13c, +222%) | 451 | List now |
-| Minor Mana Potion | 124 Horde | 61% (27%) | 97c (31c, +213%) | 245 | List now |
-| Enchanted Lute | 114 Horde | 57% (21%) | 4s 95c (2s 64c, +88%) | 611 | List now |
-| Hi-Impact Mithril Slugs | 111 Alliance | 53% (26%) | 4c (5c, -20%) | 72848 | Hold; buy to craft |
-| Minor Healing Potion | 110 Alliance | 53% (22%) | 6c (8c, -25%) | 1510 | Hold; buy to craft |
-| Solid Sharpening Stone | 111 Alliance | 49% (19%) | 3s 57c (2s 85c, +25%) | 3889 | List now |
+| Hi-Explosive Bomb | 120 Horde | 97% (40%) | 77s 49c (43s 85c, +77%) | 273 | List now |
+| Elixir of Minor Defense | 124 Horde | 80% (39%) | 83c (8c, +938%) | 455 | List now |
+| Bronze Bar | 117 Neutral | 76% (28%) | 3s 2c (3s 9c, -2%) | 1285 | Watch |
+| Bolt of Runecloth | 116 Neutral | 72% (28%) | 36s 44c (30s 76c, +18%) | 475 | List now |
+| Elixir of Minor Strength | 123 Alliance | 66% (27%) | 6s 73c (2s 14c, +214%) | 453 | List now |
+| Minor Mana Potion | 124 Horde | 63% (27%) | 96c (31c, +210%) | 245 | List now |
+| Enchanted Lute | 114 Horde | 59% (21%) | 6s 8c (2s 65c, +129%) | 603 | List now |
+| Elixir of Fire Power | 119 Alliance | 53% (24%) | 1s 18c (84c, +40%) | 269 | List now |
+| Solid Sharpening Stone | 111 Alliance | 52% (19%) | 3s 57c (2s 85c, +25%) | 3838 | List now |
 | Elixir of Greater Defense | 119 Alliance | 49% (19%) | 25s 0c (10s 47c, +139%) | 436 | List now |
-| Elixir of Minor Fortitude | 123 Alliance | 45% (22%) | 1s 79c (63c, +184%) | 415 | List now |
-| Elixir of Minor Strength | 120 Horde | 44% (18%) | 3s 66c (1s 42c, +158%) | 303 | List now |
-| Elixir of Greater Intellect | 110 Alliance | 43% (20%) | 40s 56c (31s 10c, +30%) | 780 | List now |
-| Enchanted Lute | 113 Horde | 42% (18%) | 4s 86c (3s 44c, +41%) | 389 | List now |
+| Elixir of Minor Strength | 120 Horde | 46% (18%) | 3s 61c (1s 43c, +152%) | 297 | List now |
+| Elixir of Greater Intellect | 110 Alliance | 45% (20%) | 45s 58c (31s 11c, +47%) | 771 | List now |
+| Goblin Deviled Clams | 110 Alliance | 42% (15%) | 1s 0c (98c, +2%) | 1431 | Watch |
+| Enchanted Lute | 113 Horde | 42% (18%) | 4s 91c (3s 45c, +42%) | 393 | List now |
+| Large Seaforium Charge | 113 Horde | 41% (17%) | 50s 89c (29s 23c, +74%) | 343 | List now |
 
 ### Prices up
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Linen Reagent Bag | 113 Horde | - (53%) | 25g 5s (15s 72c, +15838%) | 92 | List now |
-| Simple Kilt | 113 Horde | - (88%) | 12g 27s (16s 39c, +7392%) | 117 | List now |
-| Dark Leather Belt | 113 Horde | - (100%) | 12g 56s (19s 92c, +6210%) | 177 | List now |
+| Simple Kilt | 113 Horde | - (88%) | 12g 27s (16s 46c, +7360%) | 117 | List now |
 | Dark Leather Belt | 110 Alliance | - (73%) | 13g 6s (40s 93c, +3093%) | 91 | List now |
-| Golden Scale Bracers | 113 Horde | - (100%) | 10g 14s (52s 83c, +1820%) | 119 | List now |
-| Crafted Solid Shot | 124 Horde | - (28%) | 1s 0c (7c, +1329%) | 11842 | List now |
-| Novice's Practice Wand | 114 Horde | - (20%) | 5s 93c (53c, +1019%) | 75 | List now |
-| Mageweave Bag | 113 Horde | - (54%) | 9g 97s (94s 64c, +954%) | 151 | List now |
-| Elixir of Minor Defense | 124 Horde | 80% (39%) | 84c (8c, +950%) | 455 | List now |
+| Lesser Magic Wand | 110 Alliance | - (100%) | 6g 51s (42s 18c, +1445%) | 215 | List now |
+| Rough Sharpening Stone | 124 Horde | - (21%) | 1s 0c (9c, +1011%) | 238 | List now |
+| Elixir of Minor Defense | 124 Horde | 80% (39%) | 83c (8c, +938%) | 455 | List now |
 | Big Bronze Bomb | 120 Horde | - (15%) | 95s 0c (9s 20c, +933%) | 124 | List now |
 | Copper Bracers | 111 Alliance | - (40%) | 4s 66c (52c, +796%) | 81 | List now |
-| Minor Mana Potion | 120 Horde | 34% (32%) | 1s 50c (17c, +782%) | 261 | List now |
+| Minor Mana Potion | 120 Horde | - (32%) | 1s 50c (17c, +782%) | 258 | List now |
 | Enchanted Mageweave Pouch | 113 Horde | - (50%) | 13g 26s (1g 59s, +731%) | 28 | List now |
-| Cooked Crab Claw | 111 Alliance | - (11%) | 5s 79c (73c, +693%) | 553 | List now |
-| Lesser Magic Wand | 110 Alliance | - (100%) | 3g 26s (42s 18c, +675%) | 215 | List now |
+| Novice's Practice Wand | 114 Horde | - (20%) | 4s 25c (53c, +702%) | 75 | List now |
+| Filet of Redgill | 116 Neutral | - (22%) | 6s 94c (1s 2c, +580%) | 855 | List now |
+| Arclight Spanner | 110 Alliance | - (100%) | 5g 2s (76s 67c, +556%) | 26 | List now |
+| Minor Mana Oil | 110 Alliance | - (100%) | 4g 69s (72s 54c, +547%) | 73 | List now |
+| Green Firework | 110 Alliance | - (15%) | 26s 66c (4s 28c, +523%) | 74 | List now |
+| Rough Grinding Stone | 116 Neutral | - (64%) | 5s 11c (83c, +516%) | 132 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Novice's Practice Wand | 113 Horde | - (100%) | 99c (2g 61s, -100%) | 55 | Hold; buy to craft |
-| Linen Cloak | 110 Alliance | - (100%) | 90c (2g 25s, -100%) | 33 | Hold; buy to craft |
-| Copper Chain Belt | 111 Alliance | - (90%) | 1s 61c (2g 46s, -99%) | 184 | Hold; buy to craft |
-| Light Leather Quiver | 110 Alliance | - (74%) | 57c (34s 63c, -98%) | 28 | Hold; buy to craft |
+| Novice's Practice Wand | 113 Horde | - (100%) | 99c (2g 60s, -100%) | 55 | Hold; buy to craft |
+| Linen Cloak | 110 Alliance | - (100%) | 93c (2g 22s, -100%) | 33 | Hold; buy to craft |
+| Copper Chain Belt | 111 Alliance | - (91%) | 1s 80c (2g 54s, -99%) | 178 | Hold; buy to craft |
+| Light Leather Quiver | 110 Alliance | - (75%) | 55c (34s 81c, -98%) | 28 | Hold; buy to craft |
 | Minor Healing Potion | 117 Neutral | - (59%) | 5c (2s 96c, -98%) | 63 | Hold; buy to craft |
-| Rough Boomstick | 110 Alliance | - (100%) | 3s 86c (2g 20s, -98%) | 34 | Hold; buy to craft |
-| Simple Kilt | 110 Alliance | - (100%) | 2s 24c (1g 1s, -98%) | 101 | Hold; buy to craft |
-| Copper Chain Pants | 119 Alliance | - (100%) | 1s 81c (78s 76c, -98%) | 37 | Hold; buy to craft |
-| Plague Doctor's Laboratory | 111 Alliance | - (29%) | 1s 0c (41s 95c, -98%) | 41 | Hold; buy to craft |
-| Handstitched Linen Britches | 114 Horde | 3% (100%) | 2s 48c (95s 82c, -97%) | 38 | Hold; buy to craft |
+| Rough Boomstick | 110 Alliance | - (100%) | 3s 86c (2g 22s, -98%) | 33 | Hold; buy to craft |
+| Simple Kilt | 110 Alliance | - (100%) | 2s 25c (1g 1s, -98%) | 101 | Hold; buy to craft |
+| Copper Chain Pants | 119 Alliance | - (100%) | 1s 81c (73s 27c, -98%) | 40 | Hold; buy to craft |
+| Handstitched Linen Britches | 114 Horde | 3% (100%) | 2s 45c (95s 13c, -97%) | 39 | Hold; buy to craft |
 | Greater Magic Wand | 113 Horde | - (100%) | 2s 11c (79s 24c, -97%) | 139 | Hold; buy to craft |
 | Copper Chain Pants | 124 Horde | - (46%) | 2s 0c (66s 11c, -97%) | 22 | Hold; buy to craft |
 | Linen Bag | 113 Horde | - (100%) | 2s 42c (79s 19c, -97%) | 65 | Hold; buy to craft |
 | Lesser Magic Wand | 114 Horde | - (100%) | 1s 28c (31s 63c, -96%) | 222 | Hold; buy to craft |
-| Embossed Leather Gloves | 119 Alliance | - (78%) | 1s 49c (31s 23c, -95%) | 145 | Hold; buy to craft |
+| Embossed Leather Gloves | 119 Alliance | - (78%) | 1s 53c (31s 26c, -95%) | 144 | Hold; buy to craft |
+| Crafted Heavy Shot | 116 Neutral | - (37%) | 3c (58c, -95%) | 1425 | Hold; buy to craft |
 
 <!-- /markets -->
 
