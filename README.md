@@ -5,7 +5,7 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798774402). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798778007). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
@@ -17,19 +17,19 @@ No market is swinging well over its usual.
 |---|---|---|---|---|---|
 | Anti-Venom | 113 Horde | - | 4s 30c (31c, +1287%) | 606 | List now |
 | Crimson Silk Pantaloons | 113 Horde | - | 20g 17s (1g 52s, +1227%) | 78 | List now |
-| Embossed Leather Gloves | 124 Horde | - | 8g 74s (2g 44s, +257%) | 122 | List now |
+| Filet of Redgill | 123 Alliance | - (100%) | 6s 65c (56c, +1088%) | 684 | List now |
+| Green Firework | 120 Horde | - | 50s 0c (7s 26c, +589%) | 22 | List now |
+| Lesser Invisibility Potion | 114 Horde | - (74%) | 9s 48c (2s 8c, +356%) | 346 | List now |
 | Rough Bronze Shoulders | 113 Horde | - | 60s 99c (19s 21c, +217%) | 24 | List now |
 | Golden Scale Bracers | 124 Horde | - | 50s 0c (19s 22c, +160%) | 23 | List now |
+| Lesser Stoneshield Potion | 114 Horde | - | 11s 54c (4s 62c, +150%) | 30 | List now |
 | Copper Tube | 117 Neutral | - | 5s 0c (2s 12c, +136%) | 24 | List now |
 | Elixir of Greater Agility | 119 Alliance | - | 42s 0c (17s 98c, +134%) | 26 | List now |
 | Greater Mender's Potion | 123 Alliance | - | 4s 99c (2s 14c, +133%) | 219 | List now |
-| Silver Contact | 113 Horde | - | 94c (44c, +114%) | 535 | List now |
+| White Linen Robe | 111 Alliance | - (65%) | 11s 66c (5s 21c, +124%) | 26 | List now |
+| Golden Scale Bracers | 111 Alliance | - | 23g 2s (10g 55s, +118%) | 154 | List now |
 | Big Iron Bomb | 123 Alliance | - | 47s 49c (23s 36c, +103%) | 66 | List now |
-| Magenta Dye | 119 Alliance | - | 52s 90c (26s 53c, +99%) | 30 | List now |
-| Transmute: Elemental Fire | 120 Horde | - | 31s 74c (16s 46c, +93%) | 165 | List now |
-| Mote of Magic | 123 Alliance | - | 10s 61c (5s 56c, +91%) | 162 | List now |
-| Red Firework | 113 Horde | - | 14s 49c (7s 89c, +84%) | 80 | List now |
-| Embossed Leather Gloves | 113 Horde | - | 77s 53c (42s 34c, +83%) | 131 | List now |
+| Magenta Dye | 119 Alliance | - (34%) | 52s 55c (27s 28c, +93%) | 31 | List now |
 
 ### Prices down
 
@@ -37,19 +37,19 @@ No market is swinging well over its usual.
 |---|---|---|---|---|---|
 | Lesser Magic Wand | 110 Alliance | - | 1s 44c (1g 7s, -99%) | 61 | Hold; buy to craft |
 | Woolen Bag | 110 Alliance | - | 3s 50c (2g 44s, -99%) | 27 | Hold; buy to craft |
+| Rough Weightstone | 114 Horde | - | 8c (2s 16c, -96%) | 2985 | Hold; buy to craft |
 | Quickdraw Quiver | 110 Alliance | - | 22s 80c (3g 5s, -93%) | 23 | Hold; buy to craft |
-| Red Linen Bag | 110 Alliance | - (100%) | 3s 37c (44s 54c, -92%) | 158 | Hold; buy to craft |
+| Red Linen Bag | 110 Alliance | - (100%) | 3s 35c (41s 62c, -92%) | 170 | Hold; buy to craft |
 | Dark Leather Cloak | 110 Alliance | - | 6s 89c (76s 2c, -91%) | 94 | Hold; buy to craft |
 | Silver Rod | 110 Alliance | - | 14s 0c (1g 17s, -88%) | 61 | Hold; buy to craft |
 | Baked Salmon | 117 Neutral | - (100%) | 17s 42c (1g 37s, -87%) | 228 | Hold; buy to craft |
-| Small Silk Pack | 110 Alliance | - | 21s 72c (1g 69s, -87%) | 44 | Hold; buy to craft |
-| Green Silk Pack | 110 Alliance | - | 61s 66c (2g 57s, -76%) | 33 | Hold; buy to craft |
+| Small Silk Pack | 110 Alliance | - | 21s 51c (1g 33s, -84%) | 58 | Hold; buy to craft |
 | Azure Silk Hood | 110 Alliance | - | 16s 92c (66s 89c, -75%) | 130 | Hold; buy to craft |
-| Gem-studded Leather Belt | 110 Alliance | - (86%) | 41s 47c (1g 32s, -69%) | 23 | Hold; buy to craft |
 | Hillman's Shoulders | 110 Alliance | - | 17s 0c (51s 92c, -67%) | 186 | Hold; buy to craft |
-| Spotted Yellowtail | 117 Neutral | - (29%) | 1s 18c (2s 70c, -56%) | 70 | Hold; buy to craft |
+| Green Silk Pack | 110 Alliance | - | 62s 56c (1g 79s, -65%) | 55 | Hold; buy to craft |
+| Gem-studded Leather Belt | 110 Alliance | - (77%) | 42s 60c (1g 9s, -61%) | 31 | Hold; buy to craft |
 | Dry Pork Ribs | 117 Neutral | - | 1s 0c (2s 23c, -55%) | 52 | Hold; buy to craft |
-| Black Mageweave Gloves | 110 Alliance | - (55%) | 44s 68c (88s 72c, -50%) | 146 | Hold; buy to craft |
+| Mote of Magic | 119 Alliance | - (29%) | 2c (4c, -50%) | 112 | Hold; buy to craft |
 
 <!-- /markets -->
 
