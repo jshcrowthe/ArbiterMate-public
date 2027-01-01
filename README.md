@@ -5,7 +5,7 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798788800). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798792400). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
@@ -17,39 +17,39 @@ No market is swinging well over its usual.
 |---|---|---|---|---|---|
 | Anti-Venom | 113 Horde | - | 4s 30c (31c, +1287%) | 606 | List now |
 | Crimson Silk Pantaloons | 113 Horde | - | 20g 17s (1g 52s, +1227%) | 78 | List now |
-| Golden Scale Bracers | 111 Alliance | - | 123g 19s (10g 55s, +1067%) | 154 | List now |
-| Filet of Redgill | 123 Alliance | - (100%) | 4s 7c (69c, +490%) | 734 | List now |
-| Rough Blasting Powder | 119 Alliance | - (51%) | 80c (16c, +400%) | 551 | List now |
 | White Linen Robe | 111 Alliance | - (65%) | 26s 0c (5s 21c, +399%) | 26 | List now |
-| Handstitched Linen Britches | 114 Horde | - | 4g 69s (95s 91c, +389%) | 30 | List now |
+| Greater Mana Potion | 123 Alliance | - (46%) | 13s 90c (3s 11c, +347%) | 493 | List now |
 | Incense Candle | 124 Horde | - | 8s 0c (1s 86c, +330%) | 92 | List now |
+| Lesser Mana Potion | 117 Neutral | - (99%) | 9s 59c (2s 35c, +308%) | 108 | List now |
 | Undermine Clam Chowder | 120 Horde | - | 8s 0c (1s 97c, +306%) | 35 | List now |
-| Red Firework | 114 Horde | - (100%) | 16s 54c (4s 8c, +305%) | 160 | List now |
-| Rainbow Fin Albacore | 111 Alliance | - (66%) | 60c (15c, +300%) | 983 | List now |
-| Lesser Mana Potion | 117 Neutral | - (99%) | 9s 21c (2s 35c, +292%) | 108 | List now |
+| Simple Dress | 114 Horde | - (100%) | 13s 75c (3s 46c, +297%) | 25 | List now |
+| Rainbow Fin Albacore | 111 Alliance | - (63%) | 57c (15c, +280%) | 984 | List now |
+| Filet of Redgill | 123 Alliance | - (100%) | 2s 51c (69c, +264%) | 734 | List now |
+| Copper Rod | 114 Horde | - | 1s 39c (43c, +223%) | 79 | List now |
 | Simple Poultice | 110 Alliance | - (35%) | 1s 0c (31c, +223%) | 559 | List now |
-| Lesser Invisibility Potion | 114 Horde | - (63%) | 6s 91c (2s 17c, +218%) | 354 | List now |
-| Simple Dress | 114 Horde | - (100%) | 9s 66c (3s 46c, +179%) | 25 | List now |
+| Kaldorei Spider Kabob | 111 Alliance | - (19%) | 44c (14c, +214%) | 267 | List now |
+| Hi-Explosive Bomb | 123 Alliance | - (36%) | 35s 0c (12s 91c, +171%) | 359 | List now |
+| Elixir of Minor Force | 110 Alliance | - (40%) | 1s 80c (67c, +169%) | 2117 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
 | Rough Weightstone | 114 Horde | - (73%) | 5c (2s 6c, -98%) | 3123 | Hold; buy to craft |
-| Lesser Magic Wand | 110 Alliance | - (100%) | 1s 65c (65s 89c, -97%) | 101 | Hold; buy to craft |
 | Linen Reagent Bag | 110 Alliance | - | 6s 30c (2g 47s, -97%) | 27 | Hold; buy to craft |
+| Lesser Magic Wand | 110 Alliance | - (100%) | 1s 71c (65s 26c, -97%) | 102 | Hold; buy to craft |
 | Woolen Bag | 110 Alliance | - (100%) | 3s 75c (80s 25c, -95%) | 85 | Hold; buy to craft |
 | Embossed Leather Gloves | 113 Horde | - (100%) | 2s 7c (36s 78c, -94%) | 152 | Hold; buy to craft |
 | Silvered Bronze Gauntlets | 110 Alliance | - | 13s 99c (1g 81s, -92%) | 39 | Hold; buy to craft |
 | Quickdraw Quiver | 110 Alliance | - (100%) | 22s 79c (2g 93s, -92%) | 24 | Hold; buy to craft |
-| Red Linen Bag | 110 Alliance | - (100%) | 3s 50c (38s 94c, -91%) | 183 | Hold; buy to craft |
-| Fine Leather Pants | 110 Alliance | - (100%) | 37s 17c (3g 18s, -88%) | 23 | Hold; buy to craft |
-| Silver Rod | 110 Alliance | - (100%) | 14s 31c (1g 9s, -87%) | 66 | Hold; buy to craft |
+| Red Linen Bag | 110 Alliance | - (100%) | 3s 55c (38s 94c, -91%) | 183 | Hold; buy to craft |
+| Fine Leather Pants | 110 Alliance | - (100%) | 36s 3c (2g 96s, -88%) | 25 | Hold; buy to craft |
 | Baked Salmon | 117 Neutral | - (100%) | 17s 41c (1g 17s, -85%) | 275 | Hold; buy to craft |
-| Rough Weightstone | 113 Horde | - (55%) | 9c (50c, -82%) | 61 | Hold; buy to craft |
-| Small Silk Pack | 110 Alliance | - (100%) | 21s 52c (92s 10c, -77%) | 92 | Hold; buy to craft |
+| Strong Anti-Venom | 113 Horde | - | 4s 0c (24s 24c, -83%) | 25 | Hold; buy to craft |
+| Silver Rod | 110 Alliance | - (100%) | 15s 0c (83s 59c, -82%) | 91 | Hold; buy to craft |
+| Small Silk Pack | 110 Alliance | - (88%) | 21s 55c (82s 23c, -74%) | 107 | Hold; buy to craft |
 | Filet of Redgill | 114 Horde | - | 16c (59c, -73%) | 81 | Hold; buy to craft |
-| Azure Silk Hood | 110 Alliance | - (100%) | 16s 30c (49s 60c, -67%) | 195 | Hold; buy to craft |
+| Rough Weightstone | 113 Horde | - (48%) | 9c (31c, -71%) | 112 | Hold; buy to craft |
 
 <!-- /markets -->
 
