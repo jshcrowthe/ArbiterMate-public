@@ -5,7 +5,7 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798846423). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798850005). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
@@ -15,41 +15,41 @@ No market is swinging well over its usual.
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| First Aid Kit | 117 Neutral | - (50%) | 95s 0c (8s 23c, +1054%) | 146 | List now |
-| Rough Sharpening Stone | 113 Horde | 47% (42%) | 69c (7c, +886%) | 753 | List now |
-| Gyrochronatom | 116 Neutral | - (23%) | 80s 0c (11s 41c, +601%) | 81 | List now |
-| Draught of Dream Vision | 111 Alliance | - (34%) | 49s 0c (7s 73c, +534%) | 56 | List now |
-| Enchanted Lute | 119 Alliance | - (53%) | 13s 92c (2s 42c, +475%) | 208 | List now |
-| Mystery Stew | 110 Alliance | - (23%) | 30s 0c (5s 22c, +475%) | 74 | List now |
-| Rockscale Cod | 110 Alliance | 46% (42%) | 45c (8c, +462%) | 2051 | List now |
-| Light Armor Kit | 123 Alliance | - (34%) | 1s 13c (21c, +438%) | 112 | List now |
-| Clever Poultice | 110 Alliance | - (23%) | 4s 50c (87c, +417%) | 424 | List now |
-| Minor Arcane Elixir | 119 Alliance | 26% (25%) | 2s 93c (59c, +397%) | 287 | List now |
-| Fire Protection Potion | 120 Horde | 71% (66%) | 73s 26c (14s 77c, +396%) | 67 | List now |
-| Heavy Armor Kit | 113 Horde | 17% (16%) | 37s 64c (7s 86c, +379%) | 295 | List now |
-| Silver Skeleton Key | 110 Alliance | 34% (31%) | 5s 85c (1s 25c, +368%) | 340 | List now |
-| Rough Grinding Stone | 123 Alliance | - (23%) | 29c (7c, +314%) | 270 | List now |
-| Longjaw Mud Snapper | 120 Horde | 45% (40%) | 61c (15c, +307%) | 930 | List now |
+| First Aid Kit | 117 Neutral | - (99%) | 82s 64c (8s 16c, +913%) | 142 | List now |
+| Rough Sharpening Stone | 113 Horde | 47% (41%) | 68c (7c, +871%) | 731 | List now |
+| Draught of Dream Vision | 111 Alliance | - (34%) | 49s 0c (7s 73c, +534%) | 54 | List now |
+| Gyrochronatom | 116 Neutral | - (22%) | 80s 0c (12s 84c, +523%) | 79 | List now |
+| Enchanted Lute | 119 Alliance | - (53%) | 13s 68c (2s 42c, +465%) | 201 | List now |
+| Scorpid Surprise | 114 Horde | - (39%) | 99c (18c, +450%) | 348 | List now |
+| Clever Poultice | 110 Alliance | - (23%) | 4s 50c (87c, +417%) | 410 | List now |
+| Rockscale Cod | 110 Alliance | 47% (42%) | 40c (8c, +400%) | 1980 | List now |
+| Heavy Armor Kit | 113 Horde | 18% (16%) | 37s 64c (7s 86c, +379%) | 285 | List now |
+| Light Armor Kit | 123 Alliance | - (32%) | 1s 9c (23c, +374%) | 112 | List now |
+| Guardian Cloak | 110 Alliance | - (33%) | 4g 58s (98s 64c, +365%) | 21 | List now |
+| Slitherskin Mackerel | 113 Horde | 47% (44%) | 2s 98c (65c, +358%) | 1093 | List now |
+| Silver Skeleton Key | 110 Alliance | 35% (31%) | 5s 60c (1s 25c, +348%) | 328 | List now |
+| Rough Copper Vest | 113 Horde | - (39%) | 46s 70c (10s 99c, +325%) | 39 | List now |
+| Jungle Stew | 117 Neutral | - (52%) | 90s 0c (22s 40c, +302%) | 45 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Lesser Magic Wand | 124 Horde | - (100%) | 2s 9c (12g 21s, -100%) | 70 | Hold; buy to craft |
-| Arclight Spanner | 110 Alliance | - (100%) | 4s 17c (2g 7s, -98%) | 27 | Hold; buy to craft |
-| Rough Weightstone | 114 Horde | 18% (41%) | 4c (1s 54c, -97%) | 3613 | Hold; buy to craft |
-| Handstitched Linen Britches | 114 Horde | - (100%) | 2s 44c (58s 48c, -96%) | 43 | Hold; buy to craft |
-| Linen Reagent Bag | 110 Alliance | - (100%) | 6s 22c (1g 3s, -94%) | 57 | Hold; buy to craft |
-| Brown Linen Robe | 114 Horde | - (96%) | 2s 0c (31s 43c, -94%) | 84 | Hold; buy to craft |
-| Woolen Bag | 110 Alliance | - (60%) | 4s 52c (52s 94c, -91%) | 114 | Hold; buy to craft |
-| Strong Anti-Venom | 113 Horde | - (44%) | 2s 0c (18s 64c, -89%) | 29 | Hold; buy to craft |
-| Dark Leather Cloak | 110 Alliance | - (100%) | 6s 82c (56s 85c, -88%) | 111 | Hold; buy to craft |
-| Fine Leather Pants | 110 Alliance | - (100%) | 35s 40c (2g 60s, -86%) | 25 | Hold; buy to craft |
-| Embossed Leather Gloves | 113 Horde | - (100%) | 1s 74c (11s 63c, -85%) | 462 | Hold; buy to craft |
-| Red Linen Bag | 110 Alliance | 10% (100%) | 4s 6c (24s 11c, -83%) | 271 | Hold; buy to craft |
-| Crimson Silk Pantaloons | 113 Horde | - (100%) | 24s 85c (1g 45s, -83%) | 70 | Hold; buy to craft |
-| Big Bronze Bomb | 119 Alliance | - (76%) | 32s 50c (1g 88s, -83%) | 43 | Hold; buy to craft |
-| Lesser Magic Wand | 110 Alliance | - (77%) | 5s 89c (31s 94c, -82%) | 188 | Hold; buy to craft |
+| Lesser Magic Wand | 124 Horde | - (100%) | 2s 7c (11g 51s, -100%) | 72 | Hold; buy to craft |
+| Arclight Spanner | 110 Alliance | - (100%) | 4s 12c (1g 75s, -98%) | 31 | Hold; buy to craft |
+| Rough Weightstone | 114 Horde | 17% (40%) | 4c (1s 53c, -97%) | 3507 | Hold; buy to craft |
+| Golden Scale Bracers | 111 Alliance | - (100%) | 16s 81c (5g 98s, -97%) | 228 | Hold; buy to craft |
+| Handstitched Linen Britches | 114 Horde | - (100%) | 2s 44c (58s 48c, -96%) | 41 | Hold; buy to craft |
+| Linen Reagent Bag | 110 Alliance | - (100%) | 6s 22c (1g 3s, -94%) | 55 | Hold; buy to craft |
+| Woolen Bag | 110 Alliance | - (60%) | 4s 52c (52s 94c, -91%) | 110 | Hold; buy to craft |
+| Dark Leather Cloak | 110 Alliance | - (100%) | 6s 82c (56s 85c, -88%) | 108 | Hold; buy to craft |
+| Big Bronze Bomb | 119 Alliance | - (71%) | 25s 0c (1g 85s, -87%) | 42 | Hold; buy to craft |
+| Strong Anti-Venom | 113 Horde | - (41%) | 1s 55c (10s 33c, -85%) | 55 | Hold; buy to craft |
+| Rough Sharpening Stone | 117 Neutral | - | 9c (55c, -84%) | 30 | Hold; buy to craft |
+| Crimson Silk Pantaloons | 113 Horde | - (100%) | 24s 85c (1g 45s, -83%) | 68 | Hold; buy to craft |
+| Red Linen Bag | 110 Alliance | - (100%) | 4s 34c (24s 11c, -82%) | 261 | Hold; buy to craft |
+| Lesser Magic Wand | 110 Alliance | - (77%) | 5s 89c (31s 94c, -82%) | 181 | Hold; buy to craft |
+| Baked Salmon | 117 Neutral | - (100%) | 10s 94c (57s 75c, -81%) | 525 | Hold; buy to craft |
 
 <!-- /markets -->
 
