@@ -5,7 +5,7 @@ The public side of [ArbiterMate](https://github.com/jshcrowthe/ArbiterMate): the
 ## Markets now
 
 <!-- markets -->
-Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798860828). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
+Crafted items across 15 WoW Forever auction houses, from the hourly feed (unix time 1798864406). Prices are the average sale price over the last six hours, against the week's. Markets selling under 20 a day are left out.
 
 ### Heating up
 
@@ -15,41 +15,41 @@ No market is swinging well over its usual.
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Simple Kilt | 114 Horde | - (84%) | 12g 52s (51s 15c, +2348%) | 152 | List now |
-| Iron Buckle | 119 Alliance | 50% (42%) | 49s 99c (3s 3c, +1550%) | 237 | List now |
-| First Aid Kit | 117 Neutral | - (99%) | 76s 47c (8s 16c, +837%) | 129 | List now |
-| Leather Tourniquet | 113 Horde | - (29%) | 17s 68c (1s 99c, +788%) | 75 | List now |
+| Simple Kilt | 114 Horde | - (84%) | 12g 52s (51s 15c, +2348%) | 148 | List now |
+| Mote of Magic | 119 Alliance | 64% (53%) | 50c (3c, +1567%) | 338 | List now |
+| Iron Buckle | 119 Alliance | 52% (42%) | 49s 99c (3s 3c, +1550%) | 230 | List now |
+| Small Leather Ammo Pouch | 110 Alliance | - (24%) | 14s 50c (1s 26c, +1051%) | 39 | List now |
+| Leather Tourniquet | 113 Horde | - (29%) | 17s 68c (1s 99c, +788%) | 73 | List now |
 | Faction Banner | 124 Horde | - (35%) | 23s 33c (2s 76c, +745%) | 28 | List now |
-| Rough Sharpening Stone | 113 Horde | 50% (40%) | 65c (9c, +622%) | 682 | List now |
-| Rough Copper Vest | 113 Horde | - (60%) | 77s 31c (11s 20c, +590%) | 37 | List now |
-| Hot Lion Chops | 116 Neutral | - | 15s 49c (2s 30c, +573%) | 34 | List now |
-| Spicy Smoothie | 120 Horde | - | 70s 74c (10s 73c, +559%) | 22 | List now |
-| Silver Skeleton Key | 114 Horde | 71% (61%) | 4s 62c (78c, +492%) | 320 | List now |
-| Cured Heavy Hide | 116 Neutral | - (25%) | 95s 0c (16s 42c, +479%) | 160 | List now |
-| Scorpid Surprise | 114 Horde | - (39%) | 99c (18c, +450%) | 315 | List now |
-| Iron Oven | 117 Neutral | - (62%) | 2g 14s (39s 69c, +440%) | 205 | List now |
-| Rockscale Cod | 110 Alliance | 48% (40%) | 40c (8c, +400%) | 1813 | List now |
-| Sagefish Delight | 117 Neutral | - (26%) | 37s 25c (7s 61c, +389%) | 121 | List now |
+| Lesser Mana Oil | 117 Neutral | - (64%) | 2g 15s (26s 77c, +705%) | 50 | List now |
+| Mithril Gyro-Shot | 123 Alliance | - (21%) | 65c (9c, +622%) | 16903 | List now |
+| Girdle of the Dawn | 110 Alliance | - (73%) | 26g 12s (3g 69s, +608%) | 23 | List now |
+| Rough Copper Vest | 113 Horde | - (60%) | 77s 31c (11s 20c, +590%) | 36 | List now |
+| Hot Lion Chops | 116 Neutral | - | 15s 49c (2s 30c, +573%) | 33 | List now |
+| Rough Sharpening Stone | 113 Horde | 52% (40%) | 60c (9c, +567%) | 661 | List now |
+| Linen Bandage | 110 Alliance | 32% (27%) | 75c (12c, +525%) | 2896 | List now |
+| Scorpid Surprise | 114 Horde | - (39%) | 99c (18c, +450%) | 305 | List now |
+| Rockscale Cod | 110 Alliance | 50% (40%) | 41c (8c, +412%) | 1758 | List now |
 
 ### Prices down
 
 | Item | Auction house | Swing an hour (week) | Sells at (week) | Sold a day | Do |
 |---|---|---|---|---|---|
-| Lesser Magic Wand | 124 Horde | - (100%) | 2s 14c (10g 12s, -100%) | 74 | Hold; buy to craft |
-| Rough Weightstone | 114 Horde | 16% (37%) | 4c (1s 51c, -97%) | 3230 | Hold; buy to craft |
-| Arclight Spanner | 110 Alliance | - (100%) | 4s 8c (1g 45s, -97%) | 34 | Hold; buy to craft |
-| Golden Scale Bracers | 111 Alliance | - (100%) | 16s 89c (4g 82s, -96%) | 258 | Hold; buy to craft |
-| Handstitched Linen Britches | 114 Horde | - (100%) | 2s 40c (49s 92c, -95%) | 44 | Hold; buy to craft |
-| Big Bronze Bomb | 119 Alliance | - (71%) | 10s 0c (1g 85s, -95%) | 38 | Hold; buy to craft |
-| Linen Reagent Bag | 110 Alliance | - (100%) | 6s 3c (81s 77c, -93%) | 64 | Hold; buy to craft |
-| Lesser Magic Wand | 110 Alliance | - (71%) | 2s 29c (30s 77c, -93%) | 171 | Hold; buy to craft |
-| Dark Leather Cloak | 110 Alliance | - (100%) | 6s 99c (56s 85c, -88%) | 97 | Hold; buy to craft |
-| Incense Candle | 110 Alliance | - (60%) | 5c (39c, -87%) | 201 | Hold; buy to craft |
-| Silver Bar | 121 Neutral | - (41%) | 2s 0c (11s 87c, -83%) | 52 | Hold; buy to craft |
-| Red Linen Bag | 110 Alliance | - (100%) | 4s 2c (23s 79c, -83%) | 241 | Hold; buy to craft |
+| Lesser Magic Wand | 124 Horde | - (100%) | 2s 14c (9g 72s, -100%) | 75 | Hold; buy to craft |
+| Rough Weightstone | 114 Horde | 12% (36%) | 4c (1s 50c, -97%) | 3140 | Hold; buy to craft |
+| Arclight Spanner | 110 Alliance | - (100%) | 4s 8c (1g 45s, -97%) | 33 | Hold; buy to craft |
+| Golden Scale Bracers | 111 Alliance | - (100%) | 16s 89c (4g 82s, -96%) | 250 | Hold; buy to craft |
+| Big Bronze Bomb | 119 Alliance | - (68%) | 8s 33c (1g 81s, -95%) | 38 | Hold; buy to craft |
+| Handstitched Linen Britches | 114 Horde | - (100%) | 2s 40c (49s 92c, -95%) | 43 | Hold; buy to craft |
+| Linen Reagent Bag | 110 Alliance | - (100%) | 6s 3c (81s 77c, -93%) | 63 | Hold; buy to craft |
+| Lesser Magic Wand | 110 Alliance | - (71%) | 2s 29c (30s 77c, -93%) | 166 | Hold; buy to craft |
+| Lesser Magic Wand | 114 Horde | 100% (100%) | 1s 54c (16s 42c, -91%) | 298 | Hold; buy to craft |
+| Dark Leather Cloak | 110 Alliance | - (100%) | 6s 99c (56s 85c, -88%) | 95 | Hold; buy to craft |
+| Red Linen Bag | 110 Alliance | - (100%) | 3s 10c (23s 79c, -87%) | 233 | Hold; buy to craft |
+| Incense Candle | 110 Alliance | - (72%) | 5c (36c, -86%) | 210 | Hold; buy to craft |
+| Linen Cloak | 110 Alliance | - (60%) | 30c (1s 88c, -84%) | 50 | Hold; buy to craft |
 | Rough Sharpening Stone | 117 Neutral | - (47%) | 9c (53c, -83%) | 28 | Hold; buy to craft |
-| Crimson Silk Pantaloons | 113 Horde | - (100%) | 24s 85c (1g 41s, -82%) | 64 | Hold; buy to craft |
-| Fine Leather Pants | 110 Alliance | - (95%) | 31s 98c (1g 72s, -81%) | 35 | Hold; buy to craft |
+| Crimson Silk Pantaloons | 113 Horde | - (100%) | 24s 85c (1g 41s, -82%) | 62 | Hold; buy to craft |
 
 <!-- /markets -->
 
